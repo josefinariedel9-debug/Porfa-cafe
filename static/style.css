@@ -1,0 +1,3009 @@
+/* 1. Contenedor principal de la barra (el fondo verde oliva) */
+/* ==========================================
+   1. VARIABLES DE COLOR Y CONFIGURACIÓN GENERAL
+   ========================================== */
+:root {
+  --verde-oliva: #4d533c;    /* Color principal profundo */
+  --crema-fondo: #fcfaf2;    /* Fondo suave para que no sea un blanco chillón */
+  --dorado-premium: #cca262; /* Detalles, enlaces y acentos elegantes */
+  --texto-oscuro: #2b2e22;    /* Para máxima legibilidad en zonas claras */
+  --blanco-puro: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', 'Helvetica Neue', sans-serif; /* Tipografía moderna y limpia */
+  background-color: var(--crema-fondo);
+  color: var(--texto-oscuro);
+  line-height: 1.6;
+}
+
+/* ==========================================
+   2. HEADER / BARRA DE NAVEGACIÓN (Premium)
+   ========================================== */
+.sitio-header {
+  background-color: var(--verde-oliva);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra sutil que da profundidad */
+}
+
+/* Estilo de Logo tipo Cafetería de Autor */
+.logo-marca {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.logo-principal {
+  color: var(--dorado-premium);
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  font-size: 26px;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+.logo-secundario {
+  color: var(--crema-fondo);
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* Enlaces del Menú */
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: var(--crema-fondo);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: var(--dorado-premium); /* Feedback visual elegante al pasar el mouse */
+}
+
+/* ==========================================
+   3. SECCIÓN HERO / BIENVENIDA (Llamativa)
+   ========================================== */
+.hero-section {
+  padding: 90px 20px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-section h1 {
+  font-family: 'Georgia', serif;
+  font-size: 42px;
+  color: var(--verde-oliva);
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.hero-section p {
+  font-size: 18px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 35px auto;
+}
+
+/* Botón de Llamado a la Acción (Invita a hacer click) */
+.btn-principal {
+  display: inline-block;
+  background-color: var(--verde-oliva);
+  color: var(--crema-fondo);
+  padding: 14px 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  border: 2px solid var(--verde-oliva);
+  transition: all 0.3s ease;
+}
+
+.btn-principal:hover {
+  background-color: transparent;
+  color: var(--verde-oliva);
+  transform: translateY(-2px); /* Pequeño salto interactivo */
+}
+
+/* ==========================================
+   4. SECCIÓN MEDIOS DE PAGO (Limpia)
+   ========================================== */
+.pagos-section {
+  background-color: var(--blanco-puro);
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 1px solid #e1ded5;
+  border-bottom: 1px solid #e1ded5;
+}
+
+.pagos-section h4 {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.pagos-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  filter: grayscale(20%) opacity(80%); /* Suaviza los logos para que no rompan la estética */
+  transition: filter 0.3s;
+}
+
+.pagos-logos:hover {
+  filter: none; /* Recuperan su color al interactuar */
+}
+
+/* ==========================================
+   5. FOOTER (Estructurado y Correcto)
+   ========================================== */
+.sitio-footer {
+  background-color: var(--verde-oliva);
+  padding: 50px 40px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-col {
+  flex: 1;
+  color: var(--crema-fondo);
+  font-size: 14px;
+}
+
+.footer-col.about {
+  text-align: center;
+}
+
+.footer-col.about h3 {
+  color: var(--dorado-premium);
+  font-family: 'Georgia', serif;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.footer-col.copyright {
+  text-align: center;
+  font-size: 13px;
+  color: #b3b9a1;
+}
+
+.footer-col.defensa {
+  text-align: right;
+  font-size: 13px;
+}
+
+.footer-col.defensa a {
+  color: var(--dorado-premium);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-col.defensa a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================
+   6. RESPONSIVE DESIGN (Para Celulares)
+   ========================================== */
+@media (max-width: 768px) {
+  .sitio-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 30px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-col.defensa {
+    text-align: center;
+  }
+}
+
+header {
+  background-color: #55583b; /* El verde oliva de Porfa Café */
+  display: flex;
+  justify-content: space-between; /* Empuja "PORFA" a la izquierda y el menú a la derecha */
+  align-items: center;            /* Centra verticalmente los elementos */
+  padding: 15px 40px;             /* Espaciado interno de la barra */
+}
+
+/* 2. El logo "PORFA" */
+.logo {
+  color: #ffffff;                 /* Color blanco para destacar */
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-decoration: none;          /* Quita el subrayado por si es un link */
+}
+
+/* 3. La lista que contiene los enlaces (INICIO, CONTACTO, etc.) */
+nav ul {
+  display: flex;                  /* Hace que los links se pongan uno al lado del otro */
+  list-style: none;               /* Quita los puntitos de la lista */
+  margin: 0;
+  padding: 0;
+  gap: 20px;                      /* Espacio de separación entre cada link */
+}
+
+/* 4. Estilo de los enlaces individuales */
+nav ul li a {
+  color: #ebdcb9;                 /* Color crema/manteca para un contraste suave */
+  text-decoration: none;          /* Quita el subrayado azul predeterminado */
+  font-weight: 500;
+  font-size: 0.9rem;
+  text-transform: uppercase;      /* Todo en mayúsculas como lo tenías */
+  transition: color 0.3s ease;    /* Transición suave para el efecto hover */
+}
+
+/* 5. Efecto cuando pasas el mouse por encima de un link */
+nav ul li a:hover {
+  color: #ffffff;                 /* Se vuelve blanco brillante al pasar el mouse */
+}
+/*Seccion de contacto*/
+.contact-section {
+    padding: 3rem;
+    background: #000;
+    color: white;
+    text-align: center;
+}
+.contact-section h2 {
+    margin-bottom: 1.5rem;
+    font-size: 2.5crem;
+}
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+#contact-form input, #contact-form textarea {
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+}
+#contact-form button {
+    background: black;
+    border: none;
+    color: white;
+    padding: 1rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: background-color 0.3s;
+}
+#contact-form button:hover {
+    background: #333;
+
+}
+/*Animacion de cargo*/
+#contact-form button.loading {
+    background-color: #ccc;
+    cursor: not-allowed;
+    position: relative;
+}
+#contact-form button.loading::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 3px solid transparent;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: spin 1s linear infinite;
+
+}
+
+@keyframes spin {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: traslate (-50%, -50%) rotate(360deg);
+    }
+}
+
+/* ==========================================================================
+   1. RESET GENERAL (Evita que queden bordes blancos molestos)
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif; /* Puedes cambiarla por la tipografía que uses */
+  background-color: #fcfbf7;
+}
+
+/* ==========================================================================
+   2. BARRA DE NAVEGACIÓN SUPERIOR
+   ========================================================================== */
+
+/* Fondo verde oliva de lado a lado */
+.barra-navegacion {
+  background-color: #515538 !important; /* Verde oliva exacto */
+  width: 100% !important;
+  display: flex !important;
+  justify-content: space-between !important; /* PORFA a la izquierda, enlaces a la derecha */
+  align-items: center !important;            /* Centra todo verticalmente */
+  padding: 20px 50px !important;             /* Espacio interno para que respire el contenido */
+}
+
+/* El logo "PORFA" a la izquierda */
+.logo-porfa {
+  color: #ffffff !important;                 /* Color blanco */
+  font-weight: bold !important;
+  font-size: 1.5rem !important;
+  text-decoration: none !important;
+  text-transform: uppercase !important;
+  letter-spacing: 2px !important;
+}
+
+/* El menú a la derecha */
+.menu-lista {
+  display: flex !important;                  /* Coloca los botones en fila horizontal */
+  gap: 30px !important;                      /* Espacio de separación entre cada botón */
+  list-style: none !important;               /* Quita los puntitos negros */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Estilo para los botones (INICIO, CONTACTO, etc.) */
+.menu-lista li a {
+  color: #ebdcb9 !important;                 /* Color crema/manteca */
+  text-decoration: none !important;          /* Quita el subrayado azul */
+  font-weight: bold !important;
+  font-size: 0.95rem !important;
+  text-transform: uppercase !important;
+  transition: color 0.2s ease !important;
+}
+
+/* Efecto al pasar el mouse por encima de los botones */
+.menu-lista li a:hover {
+  color: #ffffff !important;                 /* Cambia a blanco */
+}
+
+
+/* ==========================================================================
+   3. BANNER "PORFA CAFE" (Abajo de la barra de navegación)
+   ========================================================================== */
+
+/* Contenedor del banner */
+.seccion-titulo-cafe {
+  background-color: #515538 !important;      /* Mismo color verde oliva */
+  width: 100% !important;
+  padding: 35px 20px !important;             /* Espacio arriba y abajo del texto */
+  display: flex !important;
+  justify-content: center !important;        /* Centra el texto horizontalmente */
+  align-items: center !important;
+}
+
+/* Título "PORFA CAFE" */
+.titulo-principal-cafe {
+  color: #ebdcb9 !important;                 /* Color crema/manteca */
+  font-size: 2.2rem !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 4px !important;            /* Espaciado de letras elegante */
+  margin: 0 !important;
+  text-align: center !important;
+}
+
+/* ==========================================================================
+   ¡FUERZA EL COLOR VERDE OLIVA EN TODO EL MENÚ SUPERIOR!
+   ========================================================================== */
+
+/* 1. Pintamos de verde oliva cualquier contenedor superior posible */
+header, 
+nav, 
+.barra-navegacion, 
+.navbar, 
+#header, 
+.nav-container {
+  background-color: #515538 !important; /* El verde oliva de Porfa Café */
+  background: #515538 !important;       /* Doble refuerzo por si acaso */
+  margin: 0 !important;
+  padding: 15px 40px !important;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: row !important;
+  justify-content: space-between !important; /* Mueve PORFA a la izquierda y menú a la derecha */
+  align-items: center !important;
+  box-sizing: border-box !important;
+}
+
+/* 2. Pintamos de verde oliva las listas dentro del menú */
+header ul, 
+nav ul, 
+.menu-lista, 
+.menu-nav {
+  background-color: transparent !important; /* Evita que la lista tape el fondo verde */
+  background: transparent !important;
+  display: flex !important;
+  gap: 25px !important;                     /* Separación entre Inicio, Contacto, etc. */
+  list-style: none !important;              /* Saca los puntitos */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* 3. Estilo para las letras (Inicio, Contacto, etc.) en color crema */
+header a, 
+nav a, 
+.menu-lista li a, 
+.menu-nav a {
+  color: #ebdcb9 !important;                /* Color crema/manteca */
+  text-decoration: none !important;         /* Quita el subrayado */
+  font-weight: bold !important;
+  font-size: 0.95rem !important;
+  text-transform: uppercase !important;
+  transition: color 0.2s ease !important;
+}
+
+/* 4. El logo "PORFA" (Extremo izquierdo) en color blanco */
+.logo-porfa, 
+header > a:first-child {
+  color: #ffffff !important;                /* Blanco destacado */
+  font-size: 1.4rem !important;
+  font-weight: bold !important;
+  text-decoration: none !important;
+}
+
+/* 5. Efecto cuando pasas el mouse por arriba */
+header a:hover, 
+nav a:hover, 
+.menu-lista li a:hover {
+  color: #ffffff !important;                /* Se vuelve blanco */
+}
+
+/* Contenedor principal */
+.sobre-mi-container {
+  display: flex;
+  align-items: center;      /* Centra verticalmente la foto y el texto */
+  justify-content: space-between; /* Deja espacio proporcional entre ambos */
+  gap: 40px;                /* Separación entre la foto y el texto */
+  max-width: 1100px;        /* Ancho máximo de la sección */
+  margin: 0 auto;           /* Centra toda la sección en la pantalla */
+  padding: 20px;
+}
+
+/* Contenedor de la foto (ocupará aprox el 40% del ancho) */
+.sobre-mi-foto {
+  flex: 0 0 40%; 
+}
+
+/* Estilos para que la imagen sea grande y se adapte a su contenedor */
+.sobre-mi-foto img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;       /* Opcional: bordes ligeramente redondeados */
+  object-fit: cover;
+}
+
+/* Contenedor del texto (ocupará el resto del espacio) */
+.sobre-mi-contenido {
+  flex: 1;                  /* Toma el espacio restante */
+}
+
+.sobre-mi-contenido h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.sobre-mi-contenido p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* --- RESPONSIVE (Para que en celulares se vea uno abajo del otro) --- */
+@media (max-width: 768px) {
+  .sobre-mi-container {
+    flex-direction: column; /* Apila la foto arriba y el texto abajo en móviles */
+    text-align: center;     /* Centra el texto en pantallas chicas */
+  }
+  
+  .sobre-mi-foto {
+    flex: 0 0 100%;
+    max-width: 350px;       /* Controla que no se haga gigante en celulares */
+  }
+}
+
+/* ==========================================================================
+   BARRA DE CATEGORÍAS (Cafecitooo, Fríos, Dulces, etc.)
+   ========================================================================== */
+
+/* Contenedor de la franja */
+.categorias-container {
+  background-color: #515538 !important; /* El mismo verde oliva */
+  width: 100% !important;
+  padding: 12px 20px !important;       /* Un poco más fina que el menú de arriba */
+  display: flex !important;
+  justify-content: center !important;  /* Centra horizontalmente todo el bloque */
+  align-items: center !important;
+  box-sizing: border-box !important;
+  margin-top: 5px !important;          /* Pequeña separación con lo de arriba */
+  border-top: 1px solid rgba(235, 220, 185, 0.2); /* Sutil línea divisoria arriba */
+}
+
+/* Lista de categorías */
+.categorias-lista {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;          /* Si la pantalla es chica, bajan ordenadamente */
+  gap: 20px !important;                /* Espaciado entre cada categoría */
+  list-style: none !important;         /* Elimina puntitos */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Enlaces de categorías individuales */
+.categorias-lista li a {
+  color: #ebdcb9 !important;           /* Color crema/manteca */
+  text-decoration: none !important;    /* Quita la molesta raya azul de abajo */
+  font-weight: 600 !important;
+  font-size: 0.85rem !important;       /* Un poco más chico para diferenciarlo del menú principal */
+  text-transform: uppercase !important;/* Todo en mayúsculas */
+  letter-spacing: 1px !important;      /* Espaciado refinado entre letras */
+  padding: 6px 12px !important;        /* Espacio interno para que parezcan botones */
+  border-radius: 4px !important;
+  transition: all 0.3s ease !important;
+}
+
+/* Efecto hover (Al pasar el mouse) */
+.categorias-lista li a:hover {
+  color: #ffffff !important;           /* Texto blanco */
+  background-color: rgba(235, 220, 185, 0.15) !important; /* Sutil fondo brilloso */
+}
+
+.categorias-container {
+  background-color: #515538 !important;
+  width: 100% !important;
+  padding: 12px 20px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+  margin-top: 10px !important;
+}
+
+.categorias-lista {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 20px !important;
+  list-style: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.categorias-lista li a {
+  color: #ebdcb9 !important;
+  text-decoration: none !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  text-transform: uppercase !important;
+}
+
+/* ==========================================================================
+   BARRA DE FILTROS (Cafecito, Frios, Dulces...)
+   ========================================================================== */
+
+/* Esto pinta la franja de verde oliva de lado a lado y centra los botones */
+.menu-filtros {
+  background-color: #515538 !important; /* El verde oliva de Porfa Café */
+  width: 100% !important;
+  padding: 15px 0 !important;
+  display: flex !important;
+  justify-content: center !important;  /* Centra el menú horizontalmente */
+  align-items: center !important;
+  box-sizing: border-box !important;
+  margin-top: 10px !important;         /* Separa un poco de lo que haya arriba */
+}
+
+/* Acomoda la lista de forma horizontal y saca los puntitos */
+.menu-filtros ul {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;          /* Si la pantalla es chica, se acomodan abajo */
+  gap: 25px !important;                /* Espacio entre cada categoría */
+  list-style: none !important;         /* Quita los puntitos de la lista */
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Estilo para los botones (Letras color crema) */
+.menu-filtros ul li a {
+  color: #ebdcb9 !important;           /* Color crema/manteca */
+  text-decoration: none !important;    /* Saca la raya azul de abajo */
+  font-weight: bold !important;
+  font-size: 0.95rem !important;
+  text-transform: uppercase !important;/* Todo en mayúsculas */
+  letter-spacing: 1px !important;
+  transition: color 0.2s ease !important;
+}
+
+/* Efecto al pasar el mouse por encima */
+.menu-filtros ul li a:hover {
+  color: #ffffff !important;           /* Cambia a blanco */
+}
+
+/* ==========================================================================
+   1. CENTRAR BANNER "PORFA CAFE" (Y pintarlo de verde oliva)
+   ========================================================================== */
+.seccion-titulo-cafe, 
+header + div, 
+div:has(.titulo-principal-cafe) {
+  background-color: #515538 !important; /* Verde oliva */
+  width: 100% !important;
+  padding: 30px 20px !important;       /* Espaciado interno elegante */
+  display: flex !important;
+  justify-content: center !important;  /* Centra horizontalmente */
+  align-items: center !important;      /* Centra verticalmente */
+  box-sizing: border-box !important;
+}
+
+/* El texto de "PORFA CAFE" */
+.titulo-principal-cafe, 
+.seccion-titulo-cafe h1, 
+.seccion-titulo-cafe h2 {
+  color: #ebdcb9 !important;           /* Color crema/manteca */
+  text-align: center !important;       /* Fuerza el centrado del texto */
+  font-size: 2rem !important;
+  font-weight: bold !important;
+  letter-spacing: 4px !important;      /* Espaciado elegante */
+  margin: 0 !important;
+  width: 100% !important;
+}
+
+
+/* ==========================================================================
+   2. CENTRAR SECCIÓN DE BIENVENIDA ("Bienvenido a la página...")
+   ========================================================================== */
+/* Buscamos centrar el título principal y su texto de abajo */
+h1, h2, .titulo-bienvenida {
+  text-align: center !important;       /* Centra el título de bienvenida */
+  width: 100% !important;
+  margin-top: 40px !important;
+  margin-bottom: 15px !important;
+  font-size: 2.2rem !important;
+}
+
+/* Centra el párrafo descriptivo de abajo */
+p, .texto-bienvenida {
+  text-align: center !important;       /* Centra el texto de descripción */
+  margin: 0 auto 40px auto !important; /* Centra el bloque en la pantalla */
+  max-width: 800px !important;         /* Evita que se estire feo en pantallas gigantes */
+  font-size: 1.1rem !important;
+  color: #333333 !important;
+  line-height: 1.6 !important;
+}
+
+/* ==========================================================================
+   SECCIÓN: ¡SUMATE AL CLUB DE PORFA CAFÉ!
+   ========================================================================== */
+
+/* Contenedor externo (le da un espacio para respirar arriba y abajo) */
+.newsletter-seccion {
+  width: 100% !important;
+  padding: 60px 20px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+  background-color: #fcfbf7 !important; /* Fondo claro de la página para que resalte la tarjeta */
+}
+
+/* Tarjeta verde oliva principal */
+.newsletter-tarjeta {
+  background-color: #515538 !important; /* El verde oliva de Porfa Café */
+  padding: 45px 30px !important;
+  border-radius: 12px !important;       /* Bordes curvos modernos */
+  max-width: 800px !important;          /* Ancho máximo ideal */
+  width: 100% !important;
+  text-align: center !important;        /* Centra todo el contenido */
+  box-shadow: 0 8px 24px rgba(81, 85, 56, 0.15) !important; /* Sombra sutil con el mismo tono */
+  box-sizing: border-box !important;
+}
+
+/* Título principal */
+.newsletter-titulo {
+  color: #ffffff !important;            /* Blanco destacado */
+  font-size: 2rem !important;
+  font-weight: bold !important;
+  margin: 0 0 15px 0 !important;
+}
+
+/* Texto secundario */
+.newsletter-subtitulo {
+  color: #ebdcb9 !important;            /* Color crema suave */
+  font-size: 1.1rem !important;
+  line-height: 1.6 !important;
+  margin: 0 0 30px 0 !important;
+}
+
+/* El 5% de descuento en negrita */
+.newsletter-subtitulo strong {
+  color: #ffffff !important;
+  font-weight: bold !important;
+}
+
+/* Alinea el input y el botón en una sola línea horizontal */
+.newsletter-formulario {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 15px !important;                 /* Espacio entre el input y el botón */
+  justify-content: center !important;
+  align-items: center !important;
+  max-width: 600px !important;
+  margin: 0 auto !important;
+  width: 100% !important;
+}
+
+/* El campo de texto para el email */
+.newsletter-input {
+  flex: 1 !important;                   /* Toma el espacio disponible */
+  background-color: #ffffff !important;
+  border: 2px solid transparent !important;
+  padding: 15px 20px !important;
+  font-size: 1rem !important;
+  border-radius: 8px !important;        /* Bordes redondeados */
+  outline: none !important;
+  box-sizing: border-box !important;
+  color: #333333 !important;
+  transition: border-color 0.3s ease !important;
+}
+
+/* Al hacer click en el campo de texto */
+.newsletter-input:focus {
+  border-color: #ebdcb9 !important;     /* Borde crema al escribir */
+}
+
+/* El botón de acción */
+.newsletter-boton {
+  background-color: #ebdcb9 !important; /* Fondo crema */
+  color: #515538 !important;            /* Texto verde oliva oscuro */
+  border: none !important;
+  padding: 15px 25px !important;
+  font-size: 1rem !important;
+  font-weight: bold !important;
+  border-radius: 8px !important;        /* Bordes redondeados */
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  white-space: nowrap !important;       /* Evita que el texto se rompa en dos líneas */
+}
+
+/* Efecto hover sobre el botón */
+.newsletter-boton:hover {
+  background-color: #ffffff !important; /* Se vuelve blanco */
+  transform: translateY(-2px) !important; /* Pequeño salto interactivo */
+}
+
+/* Responsive: si la pantalla es de celular, se ponen uno abajo del otro */
+@media (max-width: 600px) {
+  .newsletter-formulario {
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+  .newsletter-input, .newsletter-boton {
+    width: 100% !important;
+  }
+}
+
+/* ==========================================================================
+   SECCIÓN: CONTACTO (Estilo Porfa Café)
+   ========================================================================== */
+
+/* Contenedor general que centra todo */
+.contacto-seccion {
+  width: 100% !important;
+  padding: 60px 20px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+  background-color: #fcfbf7 !important; /* Fondo claro de la página */
+}
+
+/* Tarjeta principal con el verde oliva característico */
+.contacto-tarjeta {
+  background-color: #515538 !important; /* Verde oliva Porfa Café */
+  padding: 45px 35px !important;
+  border-radius: 12px !important;       /* Bordes curvos igual que el Club */
+  max-width: 600px !important;          /* Ancho ideal y cómodo */
+  width: 100% !important;
+  box-shadow: 0 8px 24px rgba(81, 85, 56, 0.15) !important; /* Sombra sutil */
+  box-sizing: border-box !important;
+}
+
+/* Título "Contacto" centrado arriba */
+.contacto-titulo {
+  color: #ffffff !important;            /* Blanco destacado */
+  font-size: 2.2rem !important;
+  font-weight: bold !important;
+  text-align: center !important;
+  margin: 0 0 35px 0 !important;
+  letter-spacing: 2px !important;
+  text-transform: uppercase !important;
+}
+
+/* Formulario que contiene los campos */
+.contacto-formulario {
+  display: flex !important;
+  flex-direction: column !important;    /* Elementos uno abajo del otro */
+  gap: 20px !important;                 /* Separación uniforme entre campos */
+  width: 100% !important;
+}
+
+/* Grupos que contienen etiqueta + input/textarea */
+.contacto-grupo {
+  display: flex !important;
+  flex-direction: column !important;    /* Etiqueta arriba, campo abajo */
+  gap: 8px !important;                  /* Separación entre texto y campo */
+  text-align: left !important;
+}
+
+/* Estilo para las etiquetas (Nombre, Email, Mensaje) */
+.contacto-grupo label {
+  color: #ebdcb9 !important;            /* Color crema/manteca */
+  font-weight: bold !important;
+  font-size: 0.95rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+/* Estilo para los campos de texto (Input y Textarea) */
+.contacto-grupo input,
+.contacto-grupo textarea {
+  width: 100% !important;
+  background-color: #ffffff !important; /* Fondo blanco */
+  border: 2px solid transparent !important;
+  padding: 14px 18px !important;
+  font-size: 1rem !important;
+  font-family: inherit !important;      /* Hereda la fuente de la página */
+  border-radius: 8px !important;        /* Bordes curvos idénticos */
+  outline: none !important;
+  box-sizing: border-box !important;
+  color: #333333 !important;
+  transition: border-color 0.3s ease !important;
+}
+
+/* Evita que el textarea se pueda deformar horizontalmente */
+.contacto-grupo textarea {
+  resize: vertical !important;
+}
+
+/* Animación cuando hacés click para escribir en los campos */
+.contacto-grupo input:focus,
+.contacto-grupo textarea:focus {
+  border-color: #ebdcb9 !important;     /* Borde color crema al escribir */
+}
+
+/* Botón de envío ("Enviar Mensaje") */
+.contacto-boton {
+  background-color: #ebdcb9 !important; /* Botón crema */
+  color: #515538 !important;            /* Letras verde oliva */
+  border: none !important;
+  padding: 16px 20px !important;
+  font-size: 1.1rem !important;
+  font-weight: bold !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  border-radius: 8px !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  margin-top: 15px !important;
+  width: 100% !important;               /* Botón ancho completo de la tarjeta */
+}
+
+/* Efecto hover sobre el botón de envío */
+.contacto-boton:hover {
+  background-color: #ffffff !important; /* Se aclara a blanco al pasar el cursor */
+  transform: translateY(-2px) !important; /* Mini saltito interactivo */
+}
+
+/* ==========================================================================
+   SECCIÓN: ACERCA DE NOSOTROS (Fondo Crema Cálido)
+   ========================================================================== */
+.acerca-seccion {
+  background-color: #f6f3eb !important; /* Un crema un poco más oscuro que el fondo general */
+  width: 100% !important;
+  padding: 60px 20px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+  border-top: 1px solid rgba(81, 85, 56, 0.1) !important; /* Separación sutil */
+}
+
+.acerca-contenido {
+  max-width: 700px !important;          /* Evita que el texto de descripción se estire demasiado */
+  text-align: center !important;
+}
+
+/* Título de la sección en verde oliva */
+.acerca-titulo {
+  color: #515538 !important;            /* El verde oliva de Porfa Café */
+  font-size: 2.2rem !important;
+  font-weight: bold !important;
+  margin: 0 0 15px 0 !important;
+  letter-spacing: 1px !important;
+}
+
+/* El texto de descripción */
+.acerca-texto {
+  color: #4a4a4a !important;            /* Un gris oscuro suave y muy legible */
+  font-size: 1.1rem !important;
+  line-height: 1.7 !important;          /* Espaciado de líneas cómodo */
+  margin: 0 !important;
+}
+
+
+/* ==========================================================================
+   PIE DE PÁGINA / FOOTER (Fondo Verde Oliva)
+   ========================================================================== */
+.pie-pagina {
+  background-color: #515538 !important; /* Verde oliva Porfa Café */
+  width: 100% !important;
+  padding: 25px 20px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  box-sizing: border-box !important;
+}
+
+/* Texto del copyright */
+.footer-texto {
+  color: #ebdcb9 !important;            /* Texto color crema */
+  font-size: 0.9rem !important;
+  margin: 0 !important;
+  text-align: center !important;
+  letter-spacing: 1px !important;
+}
+
+/* ==========================================================
+   ESTILOS PARA EL CARRUSEL DE IMÁGENES
+   ========================================================== */
+
+/* Contenedor principal del carrusel */
+.contenedor-galeria {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 40px auto;
+    max-width: 500px; /* Limita el ancho máximo en pantallas grandes */
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra suave para darle profundidad */
+}
+
+/* Estilo para las imágenes */
+.mi-imagen {
+    display: none; /* Oculta todas las imágenes por defecto */
+    width: 100%;
+    height: 350px;
+    object-fit: cover; /* Hace que la imagen se adapte sin deformarse */
+    border-radius: 8px;
+    transition: opacity 0.4s ease-in-out; /* Transición suave cuando aparece */
+    opacity: 0;
+}
+
+/* Clase que activa la visibilidad de la imagen actual */
+.mi-imagen.activa {
+    display: block;
+    opacity: 1;
+}
+
+/* Estilo del botón "Siguiente" */
+#btn-siguiente {
+    margin-top: 20px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #007bff; /* Color azul de tu preferencia */
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 4px 6px rgba(0, 123, 255, 0.2);
+}
+
+/* Efectos interactivos para el botón */
+#btn-siguiente:hover {
+    background-color: #0056b3; /* Un azul más oscuro al pasar el mouse */
+}
+
+#btn-siguiente:active {
+    transform: scale(0.97); /* Efecto de "presionado" */
+}
+
+/* ==========================================================================
+   TARJETA DE GALERÍA CON FLECHAS (Estilo Porfa Café)
+   ========================================================================== */
+
+/* Contenedor blanco/crema tipo tarjeta */
+.galeria-tarjeta {
+  background-color: #ffffff !important;
+  max-width: 550px !important;           /* Ajusta el ancho máximo de la tarjeta */
+  margin: 40px auto !important;          /* La centra en pantalla y le da aire arriba/abajo */
+  padding: 20px !important;
+  border-radius: 16px !important;        /* Esquinas bien redondeadas y suaves */
+  box-shadow: 0 10px 30px rgba(81, 85, 56, 0.08) !important; /* Sombra verde oliva muy sutil */
+  box-sizing: border-box !important;
+}
+
+/* Contenedor relativo de la imagen para posicionar las flechas encima */
+.galeria-contenedor-imagen {
+  position: relative !important;
+  width: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  overflow: hidden !important;
+  border-radius: 12px !important;        /* Esquinas redondeadas para la foto */
+}
+
+/* Estilo de la imagen */
+.galeria-imagen {
+  width: 100% !important;
+  height: auto !important;
+  display: block !important;
+  object-fit: cover !important;
+}
+
+/* Estilo general para ambas flechas */
+.flecha-navegacion {
+  position: absolute !important;         /* Flotan encima de la imagen */
+  top: 50% !important;
+  transform: translateY(-50%) !important; /* Centrado vertical perfecto */
+  background-color: rgba(81, 85, 56, 0.85) !important; /* Verde oliva semi-transparente */
+  color: #ebdcb9 !important;             /* Flecha color crema */
+  border: none !important;
+  width: 45px !important;
+  height: 45px !important;
+  border-radius: 50% !important;         /* Botón circular */
+  font-size: 1.2rem !important;
+  font-weight: bold !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  cursor: pointer !important;
+  transition: all 0.3s ease !important;
+  z-index: 10 !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Posición de la flecha izquierda */
+.flecha-izq {
+  left: 15px !important;
+}
+
+/* Posición de la flecha derecha */
+.flecha-der {
+  right: 15px !important;
+}
+
+/* Efecto Hover (Al pasar el mouse por encima de las flechas) */
+.flecha-navegacion:hover {
+  background-color: #ebdcb9 !important;  /* Fondo cambia a crema */
+  color: #515538 !important;             /* Flecha cambia a verde oliva oscuro */
+  transform: translateY(-50%) scale(1.1) !important; /* Se agranda un poquito */
+}
+
+/* Estilo para cuando se hace click */
+.flecha-navegacion:active {
+  transform: translateY(-50%) scale(0.95) !important;
+}
+
+/* ==========================================================================
+   GALERÍA COMPLEMENTOS (Ocultar/Mostrar con JS)
+   ========================================================================== */
+
+/* Escondemos todas las imágenes por defecto */
+.galeria-contenedor-imagen .mi-imagen {
+  display: none !important;
+}
+
+/* Solo mostramos la que tiene la clase 'activa' */
+.galeria-contenedor-imagen .mi-imagen.activa {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: cover !important;
+}
+
+/* ==========================================================================
+   1. MENÚ DE NAVEGACIÓN (Burger Menu)
+   ========================================================================== */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #333;
+    color: white;
+    position: relative;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* Estilos del botón Burger (oculto en escritorio) */
+.burger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    background: none;
+    border: none;
+}
+
+.burger span {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+/* Responsive: Estilos para Móviles */
+@media (max-width: 768px) {
+    .burger {
+        display: flex; /* Se muestra en pantallas pequeñas */
+    }
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #333;
+        padding: 1.5rem 0;
+        gap: 1rem;
+        align-items: center;
+        
+        /* Oculto por defecto (desplazado hacia arriba o invisible) */
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-10px);
+        transition: all 0.3s ease;
+    }
+
+    /* Clase que añade JS al hacer click */
+    .nav-links.active {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================================================
+   2. CARRUSEL DE IMÁGENES
+   ========================================================================== */
+.carrusel-contenedor {
+    position: relative;
+    max-width: 800px;
+    height: 450px;
+    margin: 2rem auto;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Todas las imágenes se apilan una sobre otra */
+.mi-imagen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+    /* Efecto de transición suave (Fading) */
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+    z-index: 1;
+}
+
+/* Solo la imagen activa se vuelve visible */
+.mi-imagen.activa {
+    opacity: 1;
+    z-index: 2;
+}
+
+/* Botones del Carrusel */
+.btn-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 1rem;
+    cursor: pointer;
+    font-size: 1.5rem;
+    z-index: 10;
+    transition: background-color 0.3s;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-carrusel:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+#btn-anterior {
+    left: 15px;
+}
+
+#btn-siguiente {
+    right: 15px;
+}
+
+/* ==========================================================================
+   3. FORMULARIO DE CONTACTO Y ESTADOS (Loading / Alerts)
+   ========================================================================== */
+.form-container {
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Botón de enviar */
+.btn-submit {
+    position: relative;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #0056b3;
+}
+
+/* Estado de carga (Loading) */
+.btn-submit.loading {
+    background-color: #5a9fd4;
+    cursor: not-allowed;
+    color: transparent; /* Oculta el texto temporalmente */
+}
+
+/* Spinner de carga */
+.btn-submit.loading::after {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 3px solid transparent;
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ==========================================================================
+   4. MENSAJES DE NOTIFICACIÓN (Flash Messages)
+   ========================================================================== */
+.flash-message {
+    padding: 1rem;
+    margin: 1rem auto;
+    max-width: 500px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.flash-message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.flash-message.danger {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Contenedor principal de la tarjeta de la galería */
+.galeria-tarjeta {
+    max-width: 500px; /* Controla el ancho máximo del carrusel en tu web */
+    margin: 2rem auto;
+    padding: 10px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor interno que limita el tamaño exacto de la foto */
+.galeria-contenedor-imagen-carrusel {
+    position: relative;
+    width: 100%;
+    height: 400px; /* Ajusta este valor si quieres el carrusel más alto o bajo */
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #f0f0f0; /* Fondo gris mientras cargan las fotos */
+}
+
+/* Estilo estricto para cada imagen */
+.mi-imagen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Recorta la imagen proporcionalmente para llenar el espacio */
+    object-position: center; /* Centra el enfoque de la foto */
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease-in-out, visibility 0.4s;
+    z-index: 1;
+}
+
+/* Clase activa gestionada por JavaScript */
+.mi-imagen.activa {
+    opacity: 1;
+    visibility: visible;
+    z-index: 2;
+}
+
+/* Botones flotantes sobre las imágenes */
+.flecha-navegacion {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: background-color 0.2s, transform 0.2s translateY(-50%);
+}
+
+.flecha-navegacion:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.flecha-izq {
+    left: 15px;
+}
+
+.flecha-der {
+    right: 15px;
+}
+
+/* Tarjeta contenedora de la galería */
+.galeria-tarjeta {
+    max-width: 600px; /* Ancho ideal para que luzca como en tu captura */
+    margin: 2rem auto;
+    padding: 15px;
+    background: #ffffff;
+    border-radius: 20px; /* Bordes redondeados elegantes */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Sombra suave */
+}
+
+/* Contenedor de la imagen y los botones */
+.galeria-contenedor-imagen-carrusel {
+    position: relative;
+    width: 100%;
+    height: 450px; /* Altura de la foto */
+    overflow: hidden;
+    border-radius: 15px;
+    background-color: #f7f7f7;
+}
+
+/* Estilo de las imágenes */
+.mi-imagen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    object-position: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.5s ease-in-out, visibility 0.5s;
+    z-index: 1;
+}
+
+/* Imagen activa */
+.mi-imagen.activa {
+    opacity: 1;
+    visibility: visible;
+    z-index: 2;
+}
+
+/* Botones de navegación (Flechas circulares) */
+.flecha-navegacion {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(94, 98, 76, 0.7); /* Color verdoso/oliva translúcido como en tu diseño */
+    color: #ffffff;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: background-color 0.3s, transform 0.2s translateY(-50%);
+}
+
+.flecha-navegacion:hover {
+    background-color: rgba(94, 98, 76, 0.9);
+    transform: scale(1.05) translateY(-50%);
+}
+
+.flecha-izq {
+    left: 15px;
+}
+
+.flecha-der {
+    right: 15px;
+}
+
+/* Tarjeta contenedora principal */
+.galeria-tarjeta {
+    max-width: 550px; /* Ancho ideal y compacto */
+    margin: 3rem auto;
+    padding: 12px;
+    background: #ffffff;
+    border-radius: 24px; /* Bordes redondeados más orgánicos */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.02); /* Sombra difuminada muy elegante */
+    transition: transform 0.3s ease;
+}
+
+.galeria-tarjeta:hover {
+    transform: translateY(-2px); /* Pequeña elevación interactiva */
+}
+
+/* Contenedor interno de la imagen */
+.galeria-contenedor-imagen-carrusel {
+    position: relative;
+    width: 100%;
+    height: 480px; /* Proporción ideal vertical para retratos */
+    overflow: hidden;
+    border-radius: 18px;
+    background-color: #fcfcfc;
+}
+
+/* Las imágenes del carrusel */
+.mi-imagen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajuste perfecto sin deformar */
+    object-position: center;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.02); /* Preparadas con un ligero zoom */
+    transition: opacity 0.6s cubic-bezier(0.4, 0, 0.2, 1), 
+                visibility 0.6s, 
+                transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+}
+
+/* Imagen activa (transición ultra suave) */
+.mi-imagen.activa {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1); /* Vuelve a su tamaño normal al aparecer */
+    z-index: 2;
+}
+
+/* Botones de navegación minimalistas (Flechas circulares) */
+.flecha-navegacion {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(94, 98, 76, 0.75); /* Hermoso tono oliva translúcido */
+    color: #ffffff;
+    border: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    backdrop-filter: blur(4px); /* Efecto esmerilado detrás del botón */
+    -webkit-backdrop-filter: blur(4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.flecha-navegacion:hover {
+    background-color: rgba(94, 98, 76, 0.95);
+    transform: translateY(-50%) scale(1.08); /* Crece ligeramente al pasar el cursor */
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Posición exacta de las flechas */
+.flecha-izq {
+    left: 16px;
+}
+
+.flecha-der {
+    right: 16px;
+}
+
+/* Desactivar selección de texto al hacer doble clic rápido en las flechas */
+.flecha-navegacion, .galeria-tarjeta {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Contenedor general de la sección - Reducimos los paddings para que sea más fina */
+.seccion-pagos {
+  background-color: #5d6344; /* Color verde oliva */
+  padding: 10px 0; /* Bajamos de 30px a 10px arriba y abajo para hacerla bien finita */
+  text-align: center;
+  overflow: hidden; 
+  font-family: sans-serif;
+}
+
+/* Título de la sección - Achicamos la letra y el margen */
+.titulo-pagos {
+  color: #f7e7c4; 
+  font-size: 0.85rem; /* Letra más pequeña y delicada */
+  margin: 0 0 8px 0;  /* Margen inferior reducido al mínimo */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* El contenedor del carrusel */
+.carrusel-pagos {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 30px; /* Limitamos la altura máxima del carrusel */
+}
+
+/* El carril que contiene las imágenes */
+.carrusel-track {
+  display: flex;
+  width: max-content;
+  gap: 30px; /* Reducimos un poco el espacio entre logos para que fluya mejor en una franja fina */
+  align-items: center;
+  animation: deslizar-logos 20s linear infinite;
+}
+
+/* Estilo para cada imagen de logo - Las hacemos más bajas para que quepan en la línea fina */
+.carrusel-track img {
+  height: 22px; /* Bajamos la altura de 35px a 22px */
+  width: auto;  
+  font-size: 11px; /* Achica el texto roto temporal por si aún no cargaste las imágenes */
+  color: #f7e7c4;
+}
+
+/* Pausa al pasar el mouse */
+.carrusel-pagos:hover .carrusel-track {
+  animation-play-state: paused;
+}
+
+/* Animación de desplazamiento */
+@keyframes deslizar-logos {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Contenedor general del Footer */
+/* Contenedor general del Footer - Aseguramos el fondo verde oliva */
+.footer-sitio {
+  background-color: #5d6344 !important; /* Fuerza el fondo verde oliva */
+  color: #d1c5a5 !important;            /* Fuerza las letras a color crema claro */
+  display: block !important;            /* Asegura que actúe como un bloque independiente */
+  clear: both !important;               /* Evita que elementos flotantes se metan dentro */
+  width: 100% !important;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* Forzar el color de los textos internos por si acaso */
+.footer-sitio p, 
+.footer-sitio li a {
+  color: #d1c5a5 !important;
+}
+
+.footer-sitio h3, 
+.footer-sitio h4 {
+  color: #f7e7c4 !important; /* Títulos en amarillo crema */
+}
+
+/* Fila de beneficios */
+.footer-beneficios {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.beneficio-item {
+  flex: 1;
+  min-width: 200px;
+}
+
+.beneficio-icono {
+  font-size: 1.5rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.beneficio-item h4 {
+  color: #f7e7c4; /* Amarillo/crema destacado */
+  font-size: 1rem;
+  text-transform: uppercase;
+  margin: 0 0 5px 0;
+  letter-spacing: 1px;
+}
+
+.beneficio-item p {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Línea divisora fina */
+.footer-divisor {
+  border: 0;
+  border-top: 1px solid rgba(247, 231, 196, 0.2); /* Crema con transparencia */
+  margin: 30px auto;
+  max-width: 1200px;
+}
+
+/* Bloque inferior con columnas */
+.footer-contenido {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-columna {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-columna h3 {
+  color: #f7e7c4; /* Títulos secundarios destacados */
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  margin: 0 0 15px 0;
+  letter-spacing: 1px;
+}
+
+/* Estilos de la lista de navegación */
+.footer-columna ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-columna ul li {
+  margin-bottom: 10px;
+}
+
+.footer-columna ul li a {
+  color: #d1c5a5;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+/* Efecto hover elegante para los enlaces */
+.footer-columna ul li a:hover {
+  color: #f7e7c4;
+}
+
+/* Datos de contacto */
+.footer-columna p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contacto-icono {
+  font-size: 1.1rem;
+}
+
+/* Sección General */
+.destacados-seccion {
+  background-color: #5d6344; /* Tu verde oliva base */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Título de la sección */
+.destacados-titulo {
+  color: #f7e7c4; /* Amarillo crema */
+  font-size: 1.8rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+/* Líneas decorativas elegantes a los costados del título */
+.destacados-titulo::before,
+.destacados-titulo::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 50px;
+  height: 1px;
+  background-color: rgba(247, 231, 196, 0.4);
+}
+.destacados-titulo::before { right: 115%; }
+.destacados-titulo::after { left: 115%; }
+
+/* Grid de Productos - Súper responsivo */
+.destacados-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Tarjeta de Producto */
+.producto-card {
+  background-color: #4b5035; /* Un verde oliva ligeramente más oscuro para dar profundidad */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Efecto hover en la tarjeta */
+.producto-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Contenedor de la Imagen */
+.producto-img-contenedor {
+  width: 100%;
+  aspect-ratio: 4 / 5; /* Hace que TODAS las fotos tengan exactamente la misma proporción portrait */
+  overflow: hidden;
+  position: relative;
+  background-color: #ecece3; /* Fondo neutro por si la imagen tarda en cargar */
+}
+
+/* Imagen con zoom suave al pasar el mouse */
+.producto-img-contenedor img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Recorta la imagen armoniosamente para rellenar el espacio */
+  transition: transform 0.5s ease;
+}
+
+.producto-card:hover .producto-img-contenedor img {
+  transform: scale(1.06); /* Zoom sutil y elegante */
+}
+
+/* Badge circular de Oferta */
+.badge-oferta {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #d1c5a5; /* Tono arena / dorado apagado */
+  color: #4b5035;
+  font-weight: bold;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  padding: 12px 6px;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 2;
+  letter-spacing: 0.5px;
+}
+
+/* Información del producto (Textos) */
+.producto-info {
+  padding: 20px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.producto-nombre {
+  color: #f7e7c4;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 0 0 12px 0;
+  font-weight: 600;
+}
+
+/* Precios */
+.producto-precios {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.precios-antiguos {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.precio-anterior {
+  color: rgba(247, 231, 196, 0.5); /* Crema con opacidad para el tachado */
+  text-decoration: line-through;
+  font-size: 0.8rem;
+}
+
+.descuento-tag {
+  background-color: rgba(209, 197, 165, 0.2);
+  color: #d1c5a5;
+  font-size: 0.7rem;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.precio-actual {
+  color: #f7e7c4;
+  font-size: 1.25rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Fondo oscuro translúcido que cubre toda la pantalla */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7); /* Oscurece el fondo de la web */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Asegura que esté por encima de todo */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+/* Clase para mostrar el modal con suavidad (se activa con JS) */
+.modal-overlay.mostrar {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Tarjeta contenedora del popup */
+.modal-contenedor {
+  background-color: #ffffff;
+  width: 90%;
+  max-width: 850px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  display: flex; /* Divide la tarjeta en 2 columnas */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  transform: scale(0.8);
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.modal-overlay.mostrar .modal-contenedor {
+  transform: scale(1); /* Animación de pop para abrirse */
+}
+
+/* Botón cerrar "X" */
+.modal-cerrar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 30px;
+  color: #5d6344; /* Tu verde oliva */
+  cursor: pointer;
+  z-index: 10;
+  transition: transform 0.2s ease;
+}
+.modal-cerrar:hover {
+  transform: scale(1.2);
+}
+
+/* Lado izquierdo (Imagen) */
+.modal-imagen {
+  flex: 1;
+  background-color: #f7f7f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.modal-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Lado derecho (Textos y Formulario) */
+.modal-contenido {
+  flex: 1.2;
+  padding: 40px 30px;
+  font-family: sans-serif;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.modal-contenido h2 {
+  font-size: 1.15rem;
+  color: #4b5035; /* Tu verde oliva oscuro */
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+}
+
+.modal-subtitulo {
+  font-size: 0.85rem;
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.modal-contenido h3 {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/* Cuadrícula de checkboxes */
+.opciones-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.opciones-grid label {
+  font-size: 0.8rem;
+  color: #555;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* Campo Email */
+.modal-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+}
+
+/* Botón de Registro */
+.modal-boton {
+  width: 100%;
+  padding: 12px;
+  background-color: #e31c2d; /* El rojo llamativo del diseño original */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.modal-boton:hover {
+  background-color: #bd1422;
+}
+
+/* Diseño Responsivo para Celulares */
+@media (max-width: 768px) {
+  .modal-contenedor {
+    flex-direction: column; /* Apila la imagen arriba y el formulario abajo en pantallas chicas */
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+  .modal-imagen {
+    height: 150px;
+  }
+  .modal-contenido {
+    padding: 25px 20px;
+  }
+}
+
+/* Contenedor de la sección del mapa */
+.seccion-mapa {
+  background-color: #5d6344; /* Tu verde oliva para unificar el fondo */
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Caja contenedora del mapa con bordes redondeados y sombra suave */
+.mapa-contenedor {
+  width: 100%;
+  max-width: 1000px; /* Ancho máximo para que no quede gigante en pantallas grandes */
+  border-radius: 15px;
+  overflow: hidden; /* Esto hace que las esquinas del mapa realmente se vean redondeadas */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); /* Sombra elegante */
+  border: 3px solid #f7e7c4; /* Un marco fino con tu color crema */
+}
+
+/* Asegura que el mapa sea completamente responsivo */
+.mapa-contenedor iframe {
+  display: block;
+  width: 100%;
+}
+
+/* Contenedor general del Footer */
+.footer-sitio {
+  background-color: #5d6344 !important;
+  color: #d1c5a5 !important;
+  font-family: sans-serif;
+  padding: 50px 20px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* Contenedor de las dos columnas (Navegación y Contactanos) */
+.footer-contenido {
+  display: flex;
+  justify-content: center; /* Centra las columnas en la pantalla */
+  gap: 100px;              /* Espacio de separación horizontal entre ellas */
+  flex-wrap: wrap;         /* Si se ve en celular, se ponen una abajo de la otra */
+  max-width: 1000px;
+  margin: 0 auto 40px auto; /* Centra el bloque y deja espacio libre abajo para el mapa */
+}
+
+/* Estilo individual de cada columna */
+.footer-columna {
+  flex: 1;
+  min-width: 250px;
+  max-width: 350px; /* Evita que se estiren demasiado y pierdan la forma */
+  text-align: left;
+}
+
+.footer-columna h3 {
+  color: #f7e7c4 !important;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  margin: 0 0 15px 0;
+  letter-spacing: 1.5px;
+}
+
+.footer-columna ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-columna ul li {
+  margin-bottom: 10px;
+}
+
+.footer-columna ul li a {
+  color: #d1c5a5 !important;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.footer-columna ul li a:hover {
+  color: #f7e7c4 !important;
+}
+
+.footer-columna p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ==========================================
+   NUEVO ESTILO DEL MAPA (Abajo y Centrado)
+   ========================================== */
+.footer-mapa {
+  width: 100%;
+  max-width: 700px;        /* Ancho ideal para que quede estético abajo */
+  margin: 0 auto;          /* Centra horizontalmente el mapa */
+  border-radius: 12px;
+  overflow: hidden;        /* Redondea las esquinas del mapa */
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  border: 2px solid #f7e7c4; /* Delicado marco crema */
+}
+
+.footer-mapa iframe {
+  display: block;
+  width: 100%;
+}
+
+/* ==========================================
+   CENTRAR LA SECCIÓN COMPLETA
+   ========================================== */
+.categoria-contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* Centra el título y las tarjetas horizontalmente */
+  justify-content: center;   /* Centra verticalmente si hay espacio */
+  width: 100%;
+  max-width: 650px;         /* <--- ESTO ACHICA TODA LA SECCIÓN (ajusta a 600px o 550px si lo quieres más chico) */
+  margin: 40px auto;        /* Centra el bloque entero en la pantalla de la web */
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+/* El título de la categoría (DULCES / BEBIDAS) */
+.titulo-categoria {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #000000;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+/* Contenedor de las tarjetas */
+.lista-productos {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;                /* Si agregas más productos, los separa limpiamente */
+}
+
+/* ==========================================
+   TU TARJETA (Sin mover elementos de lugar)
+   ========================================== */
+.producto-card {
+  background-color: #485135; /* Tu color verde oliva */
+  border-radius: 12px;       /* Bordes redondeados prolijos */
+  padding: 25px;             /* Espaciado interno para que no quede pegado al borde */
+  width: 100%;               /* Se adapta al ancho chico del contenedor */
+  box-sizing: border-box;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Nombre del producto */
+.producto-nombre {
+  color: #e6dfc8;           /* Tu color crema/dorado */
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 0 0 8px 0;
+  text-transform: uppercase;
+}
+
+/* Descripción (Mejoramos el contraste para que se lea bien) */
+.producto-descripcion {
+  color: #d1cbd4;           /* Gris claro legible sobre el verde oscuro */
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Bloque de la imagen (Mantenida abajo a la izquierda) */
+.producto-imagen-block {
+  width: 220px;             /* Ancho controlado para que no se desborde */
+  height: 160px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 15px;         /* Espacio respecto al texto de arriba */
+}
+
+.producto-imagen-block img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* Mantiene la proporción de tu foto */
+  display: block;
+}
+
+/* Bloque de precios (Abajo del todo) */
+.producto-precio-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 15px;         /* Espacio respecto a la imagen */
+}
+
+/* Precio destacado */
+.precio-principal {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Precio secundario sin impuestos */
+.precio-secundario {
+  color: #b2bc9d;           /* Tono verde claro legible */
+  font-size: 0.85rem;
+}
+
+/* Contenedor principal con el fondo verde oliva oscuro */
+  .defensa-consumidor-container {
+    background-color: #555d36; /* Ajusta este color al tono exacto de tu fondo */
+    padding: 15px;
+    text-align: center;
+    font-family: Arial, sans-serif; /* O la tipografía de tu web */
+  }
+
+  /* Estilo general para el texto */
+  .defensa-consumidor-container p {
+    color: #cca262; /* Tono dorado/naranja del texto */
+    font-size: 14px;
+    margin: 0;
+  }
+
+  /* Estilo para los enlaces interactivos */
+  .defensa-consumidor-container a {
+    color: #cca262;
+    text-decoration: none; /* Quita el subrayado por defecto */
+  }
+
+  /* Resaltado en negrita para los enlaces, tal como se ve en la imagen */
+  .defensa-consumidor-container .link-bold {
+    font-weight: bold;
+  }
+
+  /* Efecto visual al pasar el mouse por encima (opcional pero recomendado) */
+  .defensa-consumidor-container a:hover {
+    text-decoration: underline;
+  }
+
+/* Contenedor general del Footer */
+.sitio-footer {
+  background-color: #4d533c; /* Verde oliva oscuro unificado */
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Contenedor Flexbox para alinear las 3 columnas */
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; /* Distribuye el espacio uniformemente */
+  align-items: center; /* Alinea todo perfectamente al centro vertical */
+  gap: 30px; /* Separación interna entre columnas */
+}
+
+/* Estilo común para cada columna */
+.footer-col {
+  flex: 1; /* Hace que las 3 columnas tengan el mismo ancho máximo */
+  color: #fcfaf2; /* Color crema claro para el texto general */
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Ajustes específicos para "Acerca de nosotros" */
+.footer-col.about h3 {
+  color: #cca262; /* Dorado para el título */
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+/* Ajustes específicos para el Copyright (Centro) */
+.footer-col.copyright {
+  text-align: center;
+}
+
+/* Ajustes específicos para Defensa del Consumidor (Derecha) */
+.footer-col.defensa {
+  text-align: right;
+}
+
+.footer-col.defensa a {
+  color: #cca262; /* Enlaces en dorado */
+  text-decoration: none;
+}
+
+.footer-col.defensa .link-bold {
+  font-weight: bold;
+}
+
+.footer-col.defensa a:hover {
+  text-decoration: underline;
+}
+
+/* --- RESPONSIVE: Para que se vea bien en celulares --- */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column; /* Se apilan uno abajo del otro en pantallas chicas */
+    text-align: center;
+  }
+  
+  .footer-col.defensa, .footer-col.about {
+    text-align: center; /* Centra el texto en móviles */
+  }
+}
+
+/* Ajustes específicos para "Acerca de nosotros" */
+.footer-col.about {
+  text-align: center; /* Esto centrará tanto el título como el texto de abajo si lo deseas */
+}
+
+.footer-col.about h3 {
+  color: #cca262; /* Dorado para el título */
+  margin-bottom: 10px;
+  font-size: 20px;
+  text-align: center; /* Fuerza el centrado del título h3 de forma estricta */
+}
+
+/* ==========================================
+   1. VARIABLES DE COLOR Y CONFIGURACIÓN GENERAL
+   ========================================== */
+:root {
+  --verde-oliva: #4d533c;    /* Color principal profundo */
+  --crema-fondo: #fcfaf2;    /* Fondo suave para que no sea un blanco chillón */
+  --dorado-premium: #cca262; /* Detalles, enlaces y acentos elegantes */
+  --texto-oscuro: #2b2e22;    /* Para máxima legibilidad en zonas claras */
+  --blanco-puro: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', 'Helvetica Neue', sans-serif; /* Tipografía moderna y limpia */
+  background-color: var(--crema-fondo);
+  color: var(--texto-oscuro);
+  line-height: 1.6;
+}
+
+/* ==========================================
+   2. HEADER / BARRA DE NAVEGACIÓN (Premium)
+   ========================================== */
+.sitio-header {
+  background-color: var(--verde-oliva);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Sombra sutil que da profundidad */
+}
+
+/* Estilo de Logo tipo Cafetería de Autor */
+.logo-marca {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.logo-principal {
+  color: var(--dorado-premium);
+  font-family: 'Georgia', serif;
+  font-weight: bold;
+  font-size: 26px;
+  letter-spacing: 2px;
+  line-height: 1.1;
+}
+
+.logo-secundario {
+  color: var(--crema-fondo);
+  font-size: 11px;
+  font-weight: 300;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* Enlaces del Menú */
+.nav-menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-menu a {
+  color: var(--crema-fondo);
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: var(--dorado-premium); /* Feedback visual elegante al pasar el mouse */
+}
+
+/* ==========================================
+   3. SECCIÓN HERO / BIENVENIDA (Llamativa)
+   ========================================== */
+.hero-section {
+  padding: 90px 20px;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-section h1 {
+  font-family: 'Georgia', serif;
+  font-size: 42px;
+  color: var(--verde-oliva);
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.hero-section p {
+  font-size: 18px;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto 35px auto;
+}
+
+/* Botón de Llamado a la Acción (Invita a hacer click) */
+.btn-principal {
+  display: inline-block;
+  background-color: var(--verde-oliva);
+  color: var(--crema-fondo);
+  padding: 14px 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 4px;
+  border: 2px solid var(--verde-oliva);
+  transition: all 0.3s ease;
+}
+
+.btn-principal:hover {
+  background-color: transparent;
+  color: var(--verde-oliva);
+  transform: translateY(-2px); /* Pequeño salto interactivo */
+}
+
+/* ==========================================
+   4. SECCIÓN MEDIOS DE PAGO (Limpia)
+   ========================================== */
+.pagos-section {
+  background-color: var(--blanco-puro);
+  padding: 30px 20px;
+  text-align: center;
+  border-top: 1px solid #e1ded5;
+  border-bottom: 1px solid #e1ded5;
+}
+
+.pagos-section h4 {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.pagos-logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  filter: grayscale(20%) opacity(80%); /* Suaviza los logos para que no rompan la estética */
+  transition: filter 0.3s;
+}
+
+.pagos-logos:hover {
+  filter: none; /* Recuperan su color al interactuar */
+}
+
+/* ==========================================
+   5. FOOTER (Estructurado y Correcto)
+   ========================================== */
+.sitio-footer {
+  background-color: var(--verde-oliva);
+  padding: 50px 40px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-col {
+  flex: 1;
+  color: var(--crema-fondo);
+  font-size: 14px;
+}
+
+.footer-col.about {
+  text-align: center;
+}
+
+.footer-col.about h3 {
+  color: var(--dorado-premium);
+  font-family: 'Georgia', serif;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.footer-col.copyright {
+  text-align: center;
+  font-size: 13px;
+  color: #b3b9a1;
+}
+
+.footer-col.defensa {
+  text-align: right;
+  font-size: 13px;
+}
+
+.footer-col.defensa a {
+  color: var(--dorado-premium);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-col.defensa a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================
+   6. RESPONSIVE DESIGN (Para Celulares)
+   ========================================== */
+@media (max-width: 768px) {
+  .sitio-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .nav-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 30px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .footer-col.defensa {
+    text-align: center;
+  }
+}
+
+/* Estilo de la barra de categorías de tu imagen */
+.categorias-nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 15px 0;
+  border-bottom: 2px solid #ffffff; /* La línea blanca que se ve en tu imagen */
+  margin-bottom: 30px;
+}
+
+.cat-link {
+  color: #cca262; /* Tu dorado característico */
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.cat-link:hover, .cat-link.active {
+  color: #ffffff; /* Resalta en blanco cuando pasás el mouse o está activa */
+}
+
+/* Alineación interna de la tarjeta */
+.producto-footer {
+  display: flex;
+  justify-content: space-between; /* Pone el precio a la izquierda y el botón a la derecha */
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* El Botón Premium de Compra */
+.btn-compra {
+  background-color: #cca262; /* Fondo Dorado */
+  color: #4d533c; /* Texto verde oscuro para que contraste perfectamente */
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Espacio entre el texto 'Agregar' y el ícono de la bolsa */
+  transition: all 0.3s ease;
+}
+
+/* Efecto interactivo al pasar el mouse */
+.btn-compra:hover {
+  background-color: #fcfaf2; /* Cambia a crema claro */
+  color: #4d533c;
+  transform: scale(1.05); /* Se agranda un poquitito de forma sutil */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.tarjeta-cafe {
+  background-color: #4d533c;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 20px; /* Separa una tarjeta de la otra */
+  
+  /* Esto va a ordenar todo el contenido hacia abajo de forma perfecta */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+}
+
+.btn-compra {
+  background-color: #cca262; /* Tu dorado */
+  color: #4d533c;            /* Texto verde oscuro */
+  border: none;
+  padding: 10px 20px;        /* Espaciado interno (arriba/abajo izquierdo/derecho) */
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  
+  /* --- ESTO ES LO QUE CORRIGE EL TAMAÑO GIGANTE --- */
+  width: fit-content;        /* Hace que el botón mida solo lo que ocupa su texto */
+  align-self: center;        /* Lo centra perfectamente sin dejar que se estire (o usa 'flex-end' si lo querés a la derecha) */
+  
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;          /* Le da una separación sutil con los precios de arriba */
+  transition: all 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.btn-compra:hover {
+  background-color: #fcfaf2; 
+  transform: scale(1.05);     /* Un pequeño saltito interactivo */
+}
+
+.producto-card {
+  background-color: #4d533c; /* Tu verde oliva */
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  
+  /* --- ESTO EVITA QUE SE VEA GIGANTE --- */
+  max-width: 600px;     /* Ajusta este número para controlar qué tan ancha es la tarjeta */
+  margin-left: auto;    /* Estas dos líneas centran la tarjeta en la pantalla */
+  margin-right: auto;   
+  
+  display: flex;
+  flex-direction: column;
+  gap: 15px;            /* Da una separación interna prolija entre textos, precios y botón */
+}
+
+.carrito-contenedor {
+    background-color: #fcfaf2; /* Fondo crema para que resalte */
+    border: 2px solid #4d533c; /* Borde verde oliva */
+    border-radius: 12px;
+    padding: 25px;
+    max-width: 600px;
+    margin: 40px auto; /* Lo centra en la pantalla */
+    color: #4d533c;
+}
+
+.carrito-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(77, 83, 60, 0.2);
+}
+
+.carrito-item-info h4 {
+    margin: 0;
+    color: #4d533c;
+}
+
+.carrito-item-info span {
+    font-size: 13px;
+    color: #cca262; /* Dorado */
+    font-weight: bold;
+}
+
+.btn-eliminar {
+    background: none;
+    border: none;
+    color: #ff4d4d;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.carrito-total-block {
+    margin-top: 20px;
+    text-align: right;
+    border-top: 2px solid #4d533c;
+    padding-top: 15px;
+}
+
+.btn-finalizar {
+    background-color: #4d533c; /* Botón verde oscuro */
+    color: #fcfaf2;
+    border: none;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+
+.btn-finalizar:hover {
+    background-color: #cca262; /* Cambia a dorado al pasar el mouse */
+}
+
+/* Maneja el espacio y centrado del bloque */
+.contenedor-boton-finalizar {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Quita el subrayado azul que los enlaces ponen por defecto */
+.enlace-finalizar {
+    display: block;
+    text-decoration: none;
+}
+
+/* El diseño del botón en sí */
+.btn-finalizar-pedido {
+    background-color: #4a533c; /* Tu verde oliva */
+    color: white;
+    border: none;
+    padding: 15px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    display: block;
+    transition: background 0.3s;
+}
+
+/* Efecto cuando pasás el mouse por arriba */
+.btn-finalizar-pedido:hover {
+    background-color: #383f2e;
+}
+
+/* Contenedor principal del footer */
+.sitio-footer {
+    background-color: #4a533c; /* Tu color verde actual */
+    color: #f7f4eb; /* Color de texto claro */
+    padding: 40px 20px 20px 20px;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Acerca de nosotros centrado */
+.footer-seccion-centro {
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.footer-seccion-centro h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #e6c594; /* Color dorado/crema de tus títulos */
+}
+
+/* Sección de abajo: Derechos y arrepentimiento en línea o bloque ordenado */
+.footer-seccion-abajo {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.derechos {
+    margin: 0;
+    opacity: 0.8;
+}
+
+.defensa-consumidor-container p {
+    margin: 0;
+}
+
+.link-defensa {
+    color: #e6c594;
+    text-decoration: underline;
+    margin: 0 5px;
+}
+
+/* Estilos del botón de WhatsApp (Fuera del footer) */
+.contenedor-boton-finalizar {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.enlace-finalizar {
+    text-decoration: none;
+}
+
+.btn-finalizar-pedido {
+    background-color: #4a533c;
+    color: white;
+    border: 1px solid #e6c594;
+    padding: 15px;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}

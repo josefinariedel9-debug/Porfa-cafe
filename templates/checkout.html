@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra</title>
+    <!-- Vinculación corregida apuntando a tu carpeta static -->
+    <link rel="stylesheet" href="../static/checkout.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Datos de tu Pedido</h2>
+    
+    <!-- BLOQUE VISUAL PARA EL ID PERSONALIZADO -->
+    <div class="form-group" style="background-color: #f7f4eb; padding: 10px; border-radius: 6px; margin-bottom: 15px; border: 1px solid #e6c594; text-align: center;">
+        <strong style="color: #4a533c;">Código de Registro (ID):</strong> 
+        <span id="mostrar-id-pedido" style="font-family: monospace; font-weight: bold; color: #333;">Cargando...</span>
+    </div>
+
+    <!-- NUEVO: DETALLE DE LOS PRODUCTOS QUE LLEVA -->
+    <div class="form-group" style="background-color: #fff; padding: 15px; border-radius: 6px; margin-bottom: 20px; border: 1px solid #ddd;">
+        <strong style="color: #4a533c; display: block; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px;">Resumen de tu compra:</strong>
+        <div id="lista-productos-checkout" style="font-size: 14px; color: #555; line-height: 1.5;">
+            <!-- Acá se van a meter los productos dinámicamente -->
+        </div>
+    </div>
+    
+    <form id="form-checkout">
+        <div class="form-group">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" required placeholder="Tu nombre">
+        </div>
+
+        <div class="form-group">
+            <label for="apellido">Apellido:</label>
+            <input type="text" id="apellido" required placeholder="Tu apellido">
+        </div>
+
+        <div class="form-group">
+            <label for="dni">Número de DNI:</label>
+            <input type="number" id="dni" required placeholder="Ej: 12345678">
+        </div>
+
+        <div class="form-group">
+            <label for="pago">Forma de Pago:</label>
+            <select id="pago" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option value="Efectivo">Efectivo</option>
+                <option value="Transferencia">Transferencia Bancaria</option>
+                <option value="Tarjeta de Débito">Tarjeta de Débito</option>
+                <option value="Tarjeta de Crédito">Tarjeta de Crédito</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="entrega">Método de Entrega:</label>
+            <select id="entrega" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option value="Retirar en la tienda">Retirar en la tienda</option>
+                <option value="Para llevar / Delivery">Para llevar / Delivery</option>
+            </select>
+        </div>
+
+        <div class="total-box">
+            Total a pagar: $<span id="monto-total">0,00</span>
+        </div>
+
+        <button type="submit" class="btn-enviar">Confirmar y Enviar por WhatsApp 💬</button>
+    </form>
+</div>
+
+<!-- SCRIPT CORREGIDO: SUMA DE PRODUCTOS DESDE LA CLAVE CORRECTA -->
+<script>
+    // 1. Cargar datos desde localStorage usando la clave exacta del app.js
+    const idPedidoRegistrado = localStorage.getItem('idPedido') || 'SIN-ID';
+    const productosGuardados = JSON.parse(localStorage.getItem('carrito_cafeteria')) || [];
+    
+    // Mostrar el ID de pedido personalizado
+    document.getElementById('mostrar-id-pedido').innerText = idPedidoRegistrado;
+    
+    // VARIABLE GLOBAL PARA LA MATEMÁTICA DEL TOTAL
+    let totalBaseNumero = 0;
+
+    // MOSTRAR LOS PRODUCTOS Y SUS PRECIOS EN LA PANTALLA DEL FORMULARIO
+    const contenedorLista = document.getElementById('lista-productos-checkout');
+    if (productosGuardados.length === 0) {
+        contenedorLista.innerHTML = "<em>No hay productos seleccionados</em>";
+    } else {
+        let HTMLProductos = "";
+        productosGuardados.forEach(prod => {
+            let nombreProd = prod.nombre || "Producto";
+            let cantProd = prod.cantidad || 1;
+            
+            // Forzamos a que el precio sea un número para poder sumarlo
+            let precioUnitario = parseFloat(prod.precio) || 0;
+            let subtotalProducto = precioUnitario * cantProd;
+            
+            // Sumamos al acumulador matemático del total final
+            totalBaseNumero += subtotalProducto;
+
+            HTMLProductos += `
+                <div style="display: flex; justify-content: space-between; margin-bottom: 8px; border-bottom: 1px dashed #eee; padding-bottom: 4px;">
+                    <span>• ${nombreProd} <strong>(x${cantProd})</strong></span>
+                    <span style="font-weight: bold; color: #4a533c;">$ ${subtotalProducto.toLocaleString('es-AR')}</span>
+                </div>`;
+        });
+        contenedorLista.innerHTML = HTMLProductos;
+    }
+
+    const selectEntrega = document.getElementById('entrega');
+    const contenedorMonto = document.getElementById('monto-total');
+
+    // Función para calcular y actualizar el total con delivery en tiempo real
+    function actualizarTotalPantalla() {
+        let totalFinal = totalBaseNumero; // Toma la suma real acumulada de arriba
+        
+        if (selectEntrega.value === "Para llevar / Delivery") {
+            totalFinal += 3000;
+        }
+        
+        // Lo plasma formateado de forma impecable en la pantalla
+        contenedorMonto.innerText = totalFinal.toLocaleString('es-AR', {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        });
+    }
+
+    // Escuchar cambios del selector de entrega
+    selectEntrega.addEventListener('change', actualizarTotalPantalla);
+    
+    // Ejecutar inmediatamente al cargar la pantalla
+    actualizarTotalPantalla();
+
+    // 2. Manejar el envío del formulario hacia WhatsApp
+    document.getElementById('form-checkout').addEventListener('submit', function(e) {
+        e.preventDefault(); 
+
+        const nombre = document.getElementById('nombre').value;
+        const apellido = document.getElementById('apellido').value;
+        const dni = document.getElementById('dni').value;
+        const pago = document.getElementById('pago').value;
+        const entrega = document.getElementById('entrega').value;
+        const totalDefinitivo = contenedorMonto.innerText;
+
+        const telefonoComercio = "5491123270281"; 
+
+        // Listado estructurado de ítems para el mensaje final
+        let textoProductos = "";
+        productosGuardados.forEach(prod => {
+            let nombreProd = prod.nombre || "Producto";
+            let cantProd = prod.cantidad || 1;
+            let subtotal = (parseFloat(prod.precio) || 0) * cantProd;
+            textoProductos += `• ${nombreProd} (x${cantProd}) -> $${subtotal.toLocaleString('es-AR')}\n`;
+        });
+
+        // Construcción del mensaje para WhatsApp
+        let mensaje = `*NUEVO PEDIDO REGISTRADO*\n`;
+        mensaje += `*ID Pedido:* ${idPedidoRegistrado}\n\n`;
+        
+        mensaje += `*Datos del Cliente:*\n`;
+        mensaje += `• Nombre y Apellido: ${nombre} ${apellido}\n`;
+        mensaje += `• DNI: ${dni}\n\n`;
+        
+        if (textoProductos !== "") {
+            mensaje += `*Productos Solicitados:*\n${textoProductos}\n`;
+        }
+        
+        mensaje += `*Detalles de Entrega y Pago:* \n`;
+        mensaje += `• Pago: ${pago}\n`;
+        mensaje += `• Entrega: ${entrega}\n`;
+        
+        if (entrega === "Para llevar / Delivery") {
+            mensaje += `• Envío: $3.000,00 (Incluido)\n`;
+        }
+        
+        mensaje += `\n*Total a Pagar:* $${totalDefinitivo}`;
+
+        const mensajeCodificado = encodeURIComponent(mensaje);
+        const urlWhatsApp = `https://wa.me/${1123270281}?text=${mensajeCodificado}`;
+        
+        window.open(urlWhatsApp, '_blank');
+    });
+</script>
+</body>
+</html>

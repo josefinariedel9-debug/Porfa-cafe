@@ -1,0 +1,1784 @@
+   <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porfa Café - Inicio</title>
+    <link rel="stylesheet" href="../static/style.css">
+    <script src="../static/app.js"></script>
+    <body id="inicio">
+<body>
+
+    <!-- Contenedor de fondo oscuro del modal -->
+<div id="newsletter-modal" class="modal-overlay">
+  <div class="modal-contenedor">
+    
+    <!-- Botón para cerrar -->
+    <button id="cerrar-modal" class="modal-cerrar">&times;</button>
+    
+    <!-- Lado Izquierdo: Imagen promocional -->
+    <div class="modal-imagen">
+      <!-- Reemplaza "static/promo-martinez.webp" por la imagen real de tu promo -->
+      <img src="static/giuli lourdes.webp" alt="Promoción especial">
+    </div>
+    
+    <!-- Lado Derecho: Formulario de suscripción -->
+    <div class="modal-contenido">
+      <h2>🔥 Suscribite para obtener los mejores descuentos y promociones 🔥</h2>
+      <p class="modal-subtitulo">Suscribite a nuestro Newsletter y no te pierdas los descuentos y promociones exclusivas.</p>
+      
+      <form id="form-newsletter">
+        <h3>¿Qué te gustaría recibir?</h3>
+        
+        <!-- Opciones Checkbox -->
+        <div class="opciones-grid">
+          <label><input type="checkbox" name="interes" value="expresso"> Café Expresso</label>
+          <label><input type="checkbox" name="interes" value="capuccino"> Café Cappucino</label>
+          <label><input type="checkbox" name="interes" value="iced-americano"> Café Iced Americano</label>
+          <label><input type="checkbox" name="interes" value="cookie-red-velvet"> Café Red Velvet</label>
+          <label><input type="checkbox" name="interes" value="jugo-natural-de-naranja"> Jugo Natural De Naranja</label>
+          <label><input type="checkbox" name="interes" value="avocado-toast"> Avocado Toast</label>
+        </div>
+        
+        <!-- Input de Email -->
+        <input type="email" placeholder="Email *" required class="modal-input">
+        
+        <!-- Botón de Envío -->
+        <button type="submit" class="modal-boton">Registrarme</button>
+      </form>
+    </div>
+
+  </div>
+</div>
+
+    <nav class="navbar">
+        <div class="logo">PORFA</div>
+        <ul class="nav-links">
+           
+               <li><a href="#inicio">INICIO</a></li>
+               <li><a href="#contacto">CONTACTO</a></li>
+               <li><a href="#destacados">DESTACADOS</a></li>
+               <li><a href="#preguntas-frecuentes">PREGUNTAS FRECUENTES</a></li>
+               <li><a href="#acerca">ACERCA DE NOSOTROS</a></li>
+        </ul>
+        <button class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <header class="franja-superior">
+        PORFA CAFE
+    </header>
+
+    <main class="contenido">
+        <h1>Porfa Café</h1>
+        <p>Somos una cafetería de especialidad donde el tostado perfecto de cada grano convive con la dedicación de la pastelería artesanal. Creamos un refugio para que disfrutes de un café consciente, con el tiempo y la calma que cada taza merece.<p>
+    </main>
+
+  <!-- AQUÍ PEGAS EL CARRUSEL (Línea 35 en adelante) -->
+  <div class="seccion-pagos">
+    <h3 class="titulo-pagos">Medios de pago</h3>
+    <div class="carrusel-pagos">
+      <div class="carrusel-track">
+        <!-- Primer grupo de logos -->
+        <img src="../static/visa.png" alt="Visa">
+        <img src="../static/mastecard.png" alt="Mastercard">
+        <img src="../static/american.png" alt="American Express">
+        <img src="../static/banelco.png" alt="Banelco">
+        <img src="../static/cabal.png" alt="Cabal">
+        <img src="../static/link.png" alt="Link">
+        
+        <!-- Segundo grupo (Copia exacta) -->
+        <img src="../static/cencosud.png" alt="Cencosud">
+        <img src="../static/provincia.png" alt="Provincia">
+        <img src="../static/nativa.png" alt="Nativa">
+        <img src="../static/argencard.png" alt="Argencard">
+        <img src="../static/cabal-verde.png" alt="Cabal">
+        <img src="../static/naranjas.png" alt="Naranja">
+      </div>
+    </div>
+  </div>
+
+</main>
+
+
+    <a href="https://wa.me/5491112345678?text=¡Hola!%20Me%20gustaría%20hacer%20una%20consulta." class="btn-whatsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</main>
+</body>
+
+ </head>
+<body>
+<main class="contenido">
+    
+    <div class="galeria-tarjeta">
+        <div class="galeria-contenedor-imagen-carrusel">
+            
+            <button id="btn-anterior" class="flecha-navegacion flecha-izq" aria-label="Imagen anterior">&#10094;</button>
+            
+            <img class="mi-imagen activa" src="../static/giuli lourdes.webp" alt="Merch 1">
+            <img class="mi-imagen" src="../static/giuli lourdes.webp 2.webp" alt="Merch 2">
+            <img class="mi-imagen" src="../static/giuli lourdes.webp 3.webp" alt="Merch 3">
+            <img class="mi-imagen" src="../static/giuli lourdes.webp 4.webp" alt="Merch 4">
+            
+            <button id="btn-siguiente" class="flecha-navegacion flecha-der" aria-label="Siguiente imagen">&#10095;</button>
+            
+        </div>
+    </div>
+
+
+
+  <!-- Contenedor del texto -->
+  <div class="sobre-mi-contenido">
+    <h2>Sobre Mí</h2>
+    <p>¡Hola! Soy el creador detrás de <strong>Porfa Café</strong>. Mi pasión por el café de especialidad comenzó como un hobby y terminó transformándose en este proyecto.</p>
+    <p>Creemos en los procesos naturales, en el comercio justo.</p>
+  </div>
+
+   </head>
+<body>
+
+    <section id="destacados" class="destacados-seccion"></section>
+
+<section class="destacados-seccion">
+  
+  <div class="destacados-cabecera">
+    <h2 class="destacados-titulo">Destacados</h2>
+  </div>
+  
+  <div class="destacados-grid">
+    
+    <!-- Tarjeta 1: Vasito -->
+    <div class="producto-card">
+      <div class="producto-img-contenedor">
+        <img src="../static/vaso-porfa.png" alt="Vasito Plástico">
+      </div>
+      <div class="producto-info">
+        <h3 class="producto-nombre">Vasito Plástico</h3>
+        <div class="producto-precios">
+          <span class="precio-actual">$10.500,00</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Tarjeta 2: Tote Bag (Con Oferta) -->
+    <div class="producto-card">
+      <div class="producto-img-contenedor">
+        <span class="badge-oferta">Oferta</span>
+        <img src="../static/tote-bag-porfa.png" alt="Tote Bag Porfa">
+      </div>
+      <div class="producto-info">
+        <h3 class="producto-nombre">Tote Bag Porfa</h3>
+        <div class="producto-precios">
+          <div class="precios-antiguos">
+            <span class="precio-anterior">$21.500,00</span>
+            <span class="descuento-tag">16% OFF</span>
+          </div>
+          <span class="precio-actual">$18.000,00</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Tarjeta 3: Vaso Térmico -->
+    <div class="producto-card">
+      <div class="producto-img-contenedor">
+        <img src="../static/termico-porfa.png" alt="Vaso Porfa Térmico">
+      </div>
+      <div class="producto-info">
+        <h3 class="producto-nombre">Vaso Porfa Térmico</h3>
+        <div class="producto-precios">
+          <span class="precio-actual">$36.000,00</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Tarjeta 4: Remera (Con Oferta) -->
+    <div class="producto-card">
+      <div class="producto-img-contenedor">
+        <span class="badge-oferta">Oferta</span>
+        <img src="../static/remera-porfa.png" alt="Remera Porfa">
+      </div>
+      <div class="producto-info">
+        <h3 class="producto-nombre">Remera Porfa</h3>
+        <div class="producto-precios">
+          <div class="precios-antiguos">
+            <span class="precio-anterior">$35.000,00</span>
+            <span class="descuento-tag">17% OFF</span>
+          </div>
+          <span class="precio-actual">$29.000,00</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</section>
+
+   <div class="menu-filtros">
+  <ul>
+    <li><a href="#cafecito">Cafecitooo</a></li>
+    <li><a href="#frios">Frios</a></li>
+    <li><a href="#dulces">Dulces</a></li>
+    <li><a href="#juguitos">Juguitos</a></li>
+    <li><a href="#saladito">Saladito</a></li>
+    <li><a href="#sintacc">Sin Tacc</a></li>
+    <li><a href="#bebidas">Bebidas</a></li>
+  </ul>
+</div>
+
+        <div id="cafecitooo" class="categoria-contenido">
+            <h2 class="titulo-categoria">CAFECITOOO</h2>
+        <div class="lista-productos">
+                <!-- 1. INICIO DE LA TARJETA VERDE -->
+<article class="producto-card">
+    
+    <!-- Info del producto -->
+    <div class="producto-info">
+        <h3 class="producto-nombre">a. ESPRESSO</h3>
+        <p class="producto-descripcion">corto, intenso, sin vueltas. cafe 100% leche 0% agua 0%</p>
+    </div>
+    
+    <!-- Precios -->
+    <div class="producto-precio-block">
+        <span class="precio-principal">$ 3800,00</span>
+        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3140,50</span>
+    </div>
+
+    <!-- EL BOTÓN TIENE QUE ESTAR ACÁ (ADENTRO) -->
+    <button class="btn-compra" onclick="iniciarCompra('Espresso', 3800)">
+        <span>Agregar</span>
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+        </svg>
+    </button>
+
+</article> 
+<!-- 2. FIN DE LA TARJETA VERDE (Asegúrate de que este </article> cierre DESPUÉS del </button>) -->
+
+<article class="producto-card">
+        <div class="producto-info">
+            <h3 class="producto-nombre">b. ESPRESSO DOBLE</h3>
+            <p class="producto-descripcion">el doble de intensidad. cafe 100% leche 0% agua 0%</p>
+        </div>
+        <div class="producto-precio-block">
+            <span class="precio-principal">$ 4200,00</span>
+            <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3471,07</span>
+        </div>
+
+        <!-- El botón tiene que ir ACÁ ADENTRO (Líneas 269 a 274) -->
+        <button class="btn-compra" onclick="iniciarCompra('Espresso-Doble', 4200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+                <article class="producto-card">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">c. LUNGO</h3>
+                        <p class="producto-descripcion">mas suave y largo. cafe 100% + mas agua de extracción</p>
+                    </div>
+                    <div class="producto-precio-block">
+                        <span class="precio-principal">$ 4100,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3388,43</span>
+                     </div>
+                
+
+                <button class="btn-compra" onclick="iniciarCompra('Lungo', 4100)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+                <article class="producto-card">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">d. CORTADO</h3>
+                        <p class="producto-descripcion">equilibrado, va al grano. café 70% leche 0% agua 0%</p>
+                    </div>
+                    <div class="producto-precio-block">
+                        <span class="precio-principal">$ 4200,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3471,07</span>
+                    </div>
+                
+
+                <button class="btn-compra" onclick="iniciarCompra('Cortado', 4200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+                <article class="producto-card">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">e. AMERICANO</h3>
+                        <p class="producto-descripcion">más liviano, más largo. café 30% leche 0% agua 70%</p>
+                    <div class="producto-precio-block">
+                        <span class="precio-principal">$ 5000,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4132,23</span>
+                    </div>
+                
+
+                <button class="btn-compra" onclick="iniciarCompra('Americano', 5000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+                <article class="producto-card">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">f. MACCHIATO</h3>
+                        <p class="producto-descripcion">significa "manchado" 90% café 10% leche</p>
+                    <div class="producto-precio-block">
+                        <span class="precio-principal">$ 4800,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3966,94</span>
+                 </div>
+                
+
+                <button class="btn-compra" onclick="iniciarCompra('Macchiato', 4800)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+        
+                <article class="producto-card con-imagen">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">g. LATTE</h3>
+                        <p class="producto-descripcion">bien cremoso, tranqui. café 20% leche 80% agua 0%</p>
+                    </div>
+                     <div class="producto-imagen-block">
+                         <img src="../static/latte.png" alt="Latte Porfa Café">
+                     </div>
+                         <div class="producto-precio-block">
+                        <span class="precio-principal">$ 5200,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4297,52</span>
+                    </div>
+                
+                <button class="btn-compra" onclick="iniciarCompra('Latte', 5200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+                <article class="producto-card con-imagen">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">h. FLAT WHITE</h3>
+                        <p class="producto-descripcion">más intenso que un latte. café 40% leche 60% agua 0%.</p>
+                    </div>
+                     <div class="producto-imagen-block">
+                         <img src="../static/flat-white.png" alt="Flate White Porfa Café">
+                     </div>
+                     <div class="producto-precio-block">
+                        <span class="precio-principal">$ 5500,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4545,45</span>
+                    </div>
+                
+                    
+                <button class="btn-compra" onclick="iniciarCompra('Flat-White', 5500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+                
+                <article class="producto-card">
+                    <div class="producto-info con-imagen">
+                        <h3 class="producto-nombre">i. MOCCACINO</h3>
+                        <p class="producto-descripcion">suave, dulce y chocolatoso. 30% cafe 60% leche 10% chocolate.</p>
+                    </div>
+                     <div class="producto-imagen-block">
+                         <img src="../static/moccacino.png" alt="Moccacino Porfa Café">
+                     </div>
+                         <div class="producto-precio-block">
+                        <span class="precio-principal">$ 6300,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5206,61</span>
+                    </div>
+                
+                <button class="btn-compra" onclick="iniciarCompra('Moccacino', 6300)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+
+                <article class="producto-card">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">j. SUBMARINO</h3>
+                        <p class="producto-descripcion">dulce, calentito. café 0% leche 100% + chocolate.</p>
+                    </div>
+                    <div class="producto-precio-block">
+                        <span class="precio-principal">$ 5600,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4628,10</span>
+                    </div>
+                
+
+                <button class="btn-compra" onclick="iniciarCompra('Submarino', 5600)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+                <article class="producto-card">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">k. CAPUCCINO</h3>
+                        <p class="producto-descripcion">espumoso y suave. cafe 30% leche 70% agua 0%</p>
+                    </div>
+                    <div class="producto-precio-block">
+                        <span class="precio-principal">$ 5700,00</span>
+                        <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4710,74</span>
+                                
+                    </div>
+                
+                <button class="btn-compra" onclick="iniciarCompra('Capuccino', 5700)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+                
+                <div id="frios" class="categoria-contenido">
+                     <h2 class="titulo-categoria">FRIOS</h2>
+                     <div class="lista-productos">
+                          <article class="producto-card">
+                          <div class="producto-info">
+                               <h3 class="producto-nombre">a. ICED AMERICANO</h3>
+                               <p class="producto-descripcion">refrescante y suave. cafe 30% leche 0% agua 70%</p>
+                     </div>
+                     <div class="producto-precio-block">
+                          <span class="precio-principal">$ 5000,00</span>
+                          <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4132,23</span>
+                     </div>
+                
+                <button class="btn-compra" onclick="iniciarCompra('Iced-Americano', 5000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+                <article class="producto-card con-imagen">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">b. ICED LATTE</h3>
+                        <p class="producto-descripcion">frio, cremoso, facil. cafe 20% leche 80% agua 0%</p>
+                    </div>
+                    <div class="producto-imagen-block">
+                         <img src="../static/iced-latte.png" alt="Iced Latte Porfa Café">
+                    </div>
+                    <div class="producto-precio-block">
+                         <span class="precio-principal">$ 5200,00</span>
+                         <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4297,52</span>
+                    </div>
+                
+                <button class="btn-compra" onclick="iniciarCompra('Iced-Latte', 5200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+               
+                <article class="producto-card con-imagen">
+                    <div class="producto-info">
+                        <h3 class="producto-nombre">c. ICED FLAT WHITE</h3>
+                        <p class="producto-descripcion">frio, cremoso, facil. cafe 20% leche 80% agua 0%</p>
+                    </div>
+                   
+                    <div class="producto-precio-block">
+                         <span class="precio-principal">$ 5400,00</span>
+                         <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4462,81</span>
+                    </div>
+                
+                <button class="btn-compra" onclick="iniciarCompra('Iced-Flate-White', 5400)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+  </div> </div> </section> 
+
+
+</article> 
+
+        <div id="dulces" class="categoria-contenido">
+        
+        <h2 class="titulo-categoria">DULCES</h2>
+
+        <div class="lista-productos">
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">BROWNIE</h3>
+                    <p class="producto-descripcion">cuadrado de brownie de chocolate</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/brownie.png" alt="Brownie Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 5800,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4793,39</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Brownie', 5800)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">COOKIE RED VELVET</h3>
+                    <p class="producto-descripcion"></p> 
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/red-velvet.png" alt="Cookie Red Velvet Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4300,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3553,72</span>
+                </div>
+              <button class="btn-compra" onclick="iniciarCompra('Cookie-Red-Velvet', 4300)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">COOKIE TRIPLE CHOCO</h3>
+                    <p class="producto-descripcion"></p> 
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/triple-choco.png" alt="Cookie Triple Choco Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4700,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3884,30</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Cookie-Triple-Choco', 4700)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">COOKIE VAINILLA Y CHOCO</h3>
+                    <p class="producto-descripcion"></p> 
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/vainilla-y-choco.png" alt="Cookie Vainilla Y Choco Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4300,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3553,72</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Cookie-Vainilla-Y-Choco', 4300)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">CROISSANT</h3>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/croissant.png" alt="Croissant Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 3900,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3223,14</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Croissant', 3900)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">MEDIALUNA 90g</h3>
+                    <p class="producto-descripcion">medialuna a base de manteca</p>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/medialuna.png" alt="Medialuna A Base De Manteca Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 3200,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 2644,63</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Medialuna-A-Base-De-Manteca', 3200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">PEPA DE FRAMBUESA Y CHOCO BLANCO &lt;3</h3>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/pepa-frambuesa-y-choco-blanco.png" alt="Pepa De Frambuesa Y Choco Blanco Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 7000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5785,12</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Pepa-De-Frambuesa-Y-Choco-Blanco', 7000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">PEPA DE PISTACHO</h3>
+                    <p class="producto-descripcion">pepa bretona rellena de ganache de pistacho y trozos de pistacho triturados</p>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/pepa-pistacho.png" alt="Pepa De Pistacho Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 5400,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4462,81</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Pepa-De-Pistacho', 5400)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">ROLL de canela :o</h3>
+                    <p class="producto-descripcion">masa suave con relleno de canela y azúcar, horneada y cubierta con glaseado.</p>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/roll-canela.png" alt="Roll De Canela Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 8500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 7024,79</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Roll-De-Canela', 8500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">ROLL de frutos rojos</h3>
+                    <p class="producto-descripcion">masa esponjosa con frutos rojos, con glaseado.</p>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/roll-frutos-rojos.png" alt="Roll De Frutos Rojos Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 9000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 7438,02</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Roll-De-Frutos-Rojos', 9000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">ROLL de manzana</h3>
+                    <p class="producto-descripcion">masa esponjosa con manzanas caramelizadas y canela, con un toque de glaseado.</p>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/roll-manzana.png" alt="Roll De Manzana Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 8900,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 7355,37</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Roll-De-Manzana', 8900)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">TOSTADAS con mermelada y queso</h3>
+                    <p class="producto-descripcion">dos tostadas de pan de masa madre blanco o de pan semi integral con semillas + dip de queso crema + dip de mermelada :)</p>
+                </div>
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 7500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 6198,35</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Tostadas-Con-Mermelada-Y-Queso', 7500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">pepa de nutella</h3>
+                    <p class="producto-descripcion">rellena de nutella con crunchy de almendras</p>
+                </div>
+
+                <div class="producto-imagen-block">
+                    <img src="../static/pepa-nutella.png" alt="Pepa De Nutella Porfa Café">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 5400,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4462,81</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Pepa-De-Nutella', 5400)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+        </div> </div> 
+
+    <div id="juguitos" class="categoria-contenido">
+        
+        <h2 class="titulo-categoria">JUGUITOS</h2>
+
+        <div class="lista-productos">
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Jugo natural Limonada</h3>
+                    <p class="producto-descripcion">botella de jugo natural de limonada con menta y stevia. linea KANAWA. 330ml</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/limonada.png" alt="Jugo natural Limonada">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 5800,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4793,39</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Jugo-Natural-Limonada', 5800)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Jugo natural de Kale</h3>
+                    <p class="producto-descripcion">botella de jugo natural de naranja, kale, apio, jengibre, pepino, espinaca y perejil. linea KANAWA. 330ml</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/kale.png" alt="Jugo natural de Kale">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 7000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5785,12</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Jugo-Natural-De-Kale', 7000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Jugo natural de Zanahoria</h3>
+                    <p class="producto-descripcion">botella de jugo natural de zanahoria, naranja, jengibre, pomelo y semillas de chia. linea KANAWA. 330ml</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/zanahoria.png" alt="Jugo natural de Zanahoria">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 6500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5371,90</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Jugo-Natural-De-Zanahoria', 6500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Jugo natural de naranja</h3>
+                    <p class="producto-descripcion">botella de jugo natural de naranja, linea KANAWA. 330ml</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/naranja.png" alt="Jugo natural de naranja">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 5800,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4793,39</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Jugo-Natural-De-Naranja', 5800)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Jugo natural de remolacha</h3>
+                    <p class="producto-descripcion">botella de jugo natural de remolacha, naranja, limon y jengibre. linea KANAWA. 330ml</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/remolacha.png" alt="Jugo natural de remolacha">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 6500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5371,90</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Jugo-Natural-De-Remolacha', 6500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Jugo natural pomelo, naranja y frutilla</h3>
+                    <p class="producto-descripcion">botella de jugo natural de naranja, pomelo, frutilla, pimienta rosa y sal del himalaya. linea KANAWA. 330ml</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/mix.png" alt="Jugo natural pomelo, naranja y frutilla">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 6500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5371,90</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Jugo-Natural-Pomelo-Naranja-Y-Frutilla', 6500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+        </div> </div>
+
+     <div id="saladito" class="categoria-contenido">
+        
+        <h2 class="titulo-categoria">SALADITO</h2>
+
+        <div class="lista-productos">
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Avocado Toast</h3>
+                    <p class="producto-descripcion">Tostada de pan de campo o pan integral con queso crema y palta pisada, acompañada de tomates cherrys y rucula.</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/avocado.png" alt="Avocado Toast">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 9600,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 7933,88</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Avocado-Toast', 9600)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">CHIPA 3 QUESOS</h3>
+                    <p class="producto-descripcion">Chipa con 3 quesos: tybo, sardo y parmesano :$</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/chipa-3-quesos.png" alt="Chipa 3 Quesos">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4200,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3471,07</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Chipa-3-Quesos', 4200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">CHIPA 3 QUESOS / RELLENO</h3>
+                    <p class="producto-descripcion">Chipa de 3 quesos relleno de jamon y queso</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 7500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 6198,35</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Chipa-3-Quesos', 7500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">CHIPA SANDWICH</h3>
+                    <p class="producto-descripcion">prensado de chipa redondo relleno de jamon y queso cheddar.</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/tostado-chipa.png" alt="Chipa Sandwich">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 10000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 8264,46</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Chipa-Sandwich', 10000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">MEDIALUNA RELLENAAAAA</h3>
+                    <p class="producto-descripcion">de jamon y queso, obvio</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/medialuna-rellena.png" alt="Medialuna Rellena">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 6300,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5206,61</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Medialuna-Rellena', 6300)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">SCON DE QUESO</h3>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/scon.png" alt="Scon de Queso">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 5300,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 4380,17</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Scon-De-Queso', 5300)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">TOSTADO DE J/Q</h3>
+                    <p class="producto-descripcion">tostado en pan brioche, relleno de jamon y queso danbo</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/tostados.png" alt="Tostado de Jamón y Queso">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 8000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 6611,57</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Tostado-De-Jamon-Y-Queso', 8000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">TOSTADO LOMITO</h3>
+                    <p class="producto-descripcion">tostado en pan brioche relleno de lomito y queso danbo</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 9000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 7438,02</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Tostado-Lomito', 9000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Toston con huevos revueltos</h3>
+                    <p class="producto-descripcion">tostada de pan de campo o pan integral, con queso crema y huevos revueltos</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 9600,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 7933,88</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Toston-Con-Huevos-Revueltos', 9600)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">croissant rellena</h3>
+                    <p class="producto-descripcion">Croissante rellena de jamon crudo y queso untada en queso crema y con un colchon de rucula</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/croissant-rellena.png" alt="Croissant Rellena Jamón Crudo">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 12200,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 10082,64</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Croissant-Rellena-Jamon-Crudo', 12200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+        </div> </div> ```
+    
+    <div id="sin tacc" class="categoria-contenido">
+        <h2 class="titulo-categoria">SIN TACC</h2>
+
+    <div class="lista-productos">
+         <article class="producto-card con-imagen">
+                  <div class="producto-info">
+                    <h3 class="producto-nombre">Alfajor SIN TACC / SABLEE BLANCO</h3>
+                    <p class="producto-descripcion">masa de limon, relleno de dulce de leche, cubierto con chocolate blanco y crunchy de mani. LIBRE DE GLUTEN</p>
+                  </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/sin-tacc-blanco.png" alt="Alfajor Sin Tacc Sablee Blanco">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 6500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5371,90</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Alfajor-Sin-Tacc-Sablee-Blanco', 6500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Alfajor de MAIZENA</h3>
+                    <p class="producto-descripcion">alfajor de maizena LIBRE DE GLUTEN, contiene huevo y derivados de leche.</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 3900,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3223,14</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Alfajor-De-Maizena', 3900)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">MEDIALUNA SIN TACC (JyQ)</h3>
+                    <p class="producto-descripcion">medialuna envasada SINTACC rellena con jamon y queso, envuelta en aluminio para evitar la contaminacion cruzada...</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 8800,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 7272,73</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Medialuna-Sin-Tacc', 8800)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Tostado SIN TACC (JyQ)</h3>
+                    <p class="producto-descripcion">tostado envasado en papel aluminio, relleno de jamon y queso. si lo desea caliente avisar en caja.</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 12000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 9917,36</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Tostado-Sin-Tacc', 12000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">alfajor SIN TACC / CACAO</h3>
+                    <p class="producto-descripcion">masa de cacao, relleno de dulce de leche cubierto de chocolate semi amargo. LIBRE DE GLUTEN</p>
+                </div>
+                
+                <div class="producto-imagen-block">
+                    <img src="../static/sin-tacc-negro.png" alt="Alfajor Sin Tacc Cacao">
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 6500,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 5371,90</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Alfajor-Sin-Tacc-Cacao', 6500)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+        </div> </div> 
+
+        <div id="bebidas" class="categoria-contenido">
+        
+        <h2 class="titulo-categoria">BEBIDAS</h2>
+
+        <div class="lista-productos">
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Agua con gas</h3>
+                    <p class="producto-descripcion">botella de 500ml</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 3600,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 2975,21</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Agua-Con-Gas', 3600)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Agua sin gas</h3>
+                    <p class="producto-descripcion">botella de 500ml</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 3600,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 2975,21</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Agua-Sin-Gas', 3600)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">COCA</h3>
+                    <p class="producto-descripcion">Lata de coca cola 354ml.</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3305,79</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Coca', 4000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">COCA ZERO</h3>
+                    <p class="producto-descripcion">Lata de coca cola zero 354ml.</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3305,79</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Coca-Zero', 4000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">SPRITE</h3>
+                    <p class="producto-descripcion">Lata de sprite 354ml.</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3305,79</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Sprite', 4000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">SPRITE ZERO</h3>
+                    <p class="producto-descripcion">Lata de sprite zero 354ml.</p>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4000,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3305,79</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Sprite-Zero', 4000)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">TE clasico GREEN HILLS</h3>
+                </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 4200,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3471,07</span>
+                </div>
+             <button class="btn-compra" onclick="iniciarCompra('Te-Clasico-Green-Hills', 4200)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+
+            <article class="producto-card con-imagen">
+                <div class="producto-info">
+                    <h3 class="producto-nombre">Tonica de limon Schweppes</h3>
+                    <p class="producto-descripcion">Lata Schweppes 310ml.</p>
+                </div>
+                
+              <div class="producto-imagen-block">
+                  <img src="../static/tonica.png" alt="Tónica de limón Schweppes">
+              </div>
+
+                <div class="producto-precio-block">
+                    <span class="precio-principal">$ 3800,00</span>
+                    <span class="precio-secundario">SIN IMPUESTOS NACIONALES: $ 3140,50</span>
+                </div>
+            <button class="btn-compra" onclick="iniciarCompra('Tonica-De-Limon-Schweppes', 3800)">
+            <span>Agregar</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1zm3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4h-3.5zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5z"/>
+            </svg>
+        </button>
+
+    </article> <!-- ¡EL CIERRE DEL ARTICLE VA ACÁ ABAJO! -->
+</div>
+</div>
+        </div> </div>
+
+         </div>
+        </section>
+
+    
+    </div>
+</section>
+
+<!-- SECCIÓN DEL CARRITO DE COMPRAS -->
+<div class="carrito-contenedor">
+    <h2>🛒 Tu Pedido</h2>
+    
+    <!-- Aquí adentro el JavaScript va a meter los productos dinámicamente -->
+    <div id="carrito-items"></div>
+    
+    <div class="carrito-total-block">
+        <h3>Total: <span id="carrito-total-precio">$ 0,00</span></h3>
+    </div>
+    
+    <!-- EL BOTÓN AHORA TIENE UN ID "btn-ir-checkout" PARA LA MAGIA DEL SCRIPT -->
+    <div class="contenedor-boton-finalizar">
+        <button type="button" id="btn-ir-checkout" class="btn-finalizar-pedido">
+            Enviar pedido por WhatsApp 💬
+        </button>
+    </div>
+</div>
+
+<!-- LÓGICA DE CONEXIÓN, ID PERSONALIZADO Y GUARDADO DE PRODUCTOS -->
+<script>
+    document.getElementById('btn-ir-checkout').addEventListener('click', function() {
+        // 1. Generamos tu ID único combinando tu Nombre y Apellido con un número aleatorio
+        const tuNombreYApellido = "josefina-riedel"; 
+        const numeroAleatorio = Math.floor(1000 + Math.random() * 9000); // Genera 4 dígitos (Ej: 4669)
+        const idPedidoUnico = `${tuNombreYApellido}-${numeroAleatorio}`;
+
+        // 2. Guardamos el ID generado en la memoria del navegador
+        localStorage.setItem('idPedido', idPedidoUnico);
+
+        // 3. Guardamos el total actual que figura en la pantalla del carrito
+        const totalActual = document.getElementById('carrito-total-precio').innerText;
+        localStorage.setItem('totalCarrito', totalActual);
+
+        // 4. Intentamos registrar los productos reales que están cargados en tu app.js
+        // Si tu array global de productos en app.js se llama 'carrito', lo clonamos.
+        // Si no se encuentra, creamos un registro base con lo que se ve en pantalla.
+        if (typeof carrito !== 'undefined' && carrito.length > 0) {
+            localStorage.setItem('productosPedido', JSON.stringify(carrito));
+        } else {
+            // Respuesto de emergencia por si el script principal está en otro ámbito:
+            // Intentamos armar la lista leyendo directamente el texto de tu contenedor de items
+            const items = [];
+            const contenedorItems = document.getElementById('carrito-items');
+            if (contenedorItems) {
+                // Buscamos líneas o textos para no perder la información
+                const textoItems = contenedorItems.innerText || "Productos del carrito";
+                items.push({ nombre: textoItems.trim().replace(/\n/g, " | "), cantidad: 1 });
+            }
+            localStorage.setItem('productosPedido', JSON.stringify(items));
+        }
+
+        // 5. Redirigimos automáticamente a la pantalla del formulario (checkout.html)
+        // Como están en la misma carpeta 'templates', entramos directo
+        window.location.href = "checkout.html";
+    });
+</script>
+
+<!-- BOTÓN FLOTANTE INDEPENDIENTE DE WHATSAPP -->
+<a href="https://wa.me/1123270281" class="btn-whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- SECCIÓN NEWSLETTER -->
+<section class="newsletter-seccion">
+    <div class="newsletter-tarjeta">
+        <h2 class="newsletter-titulo">¡Sumate al club de Porfa Café!</h2>
+        <p class="newsletter-subtitulo">
+            Suscribite para recibir todas las novedades.
+        </p>
+        
+        <form class="newsletter-formulario">
+            <input type="email" placeholder="Ingresa tu correo electrónico" class="newsletter-input" required>
+            <button type="submit" class="newsletter-boton">Suscribirse</button>
+        </form>
+    </div>
+</section>
+
+<!-- SECCIÓN CONTACTO -->
+<section class="contacto-seccion">
+    <div class="contacto-tarjeta">
+        <h2 class="contacto-titulo">Contacto</h2>
+        
+        <form class="contacto-formulario">
+            <div class="contacto-grupo">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" placeholder="Tu nombre" required>
+            </div>
+
+            <div class="contacto-grupo">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="tu@email.com" required>
+            </div>
+
+            <div class="contacto-grupo">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" placeholder="Escribí tu mensaje acá..." required></textarea>
+            </div>
+
+            <button type="submit" class="contacto-boton">Enviar Mensaje</button>
+        </form>
+    </div>
+</section>
+
+<!-- FOOTER PRINCIPAL DEL SITIO (TODO AGRUPADO Y ORDENADO) -->
+<footer class="footer-sitio">
+    
+    <!-- Beneficios -->
+    <div class="footer-beneficios">
+        <div class="beneficio-item">
+            <span class="beneficio-icono">🚚</span>
+            <h4>Enviamos tu compra</h4>
+            <p>Entregas a todo el país</p>
+        </div>
+        <div class="beneficio-item">
+            <span class="beneficio-icono">💳</span>
+            <h4>Pagá como quieras</h4>
+            <p>Tarjetas de crédito o efectivo</p>
+        </div>
+        <div class="beneficio-item">
+            <span class="beneficio-icono">🔒</span>
+            <h4>Comprá con seguridad</h4>
+            <p>Tus datos siempre protegidos</p>
+        </div>
+    </div>
+
+    <hr class="footer-divisor">
+
+    <!-- Bloque de 2 Columnas (Navegación y Contactanos) -->
+    <div class="footer-contenido">
+        <div class="footer-columna">
+            <h3>Navegación</h3>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#preguntas-frecuentes">Preguntas Frecuentes</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-columna">
+            <h3>Contactanos</h3>
+            <p><span class="contacto-icono">✉️</span> pausamitre1101@gmail.com</p>
+            <p><span class="contacto-icono">📍</span> Presidente Bartolomé Mitre 1101, Avellaneda</p>
+        </div>
+    </div>
+
+    <!-- El Mapa -->
+    <div class="footer-mapa">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.44284898124!2d-58.3694639!3d-34.6680459!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a3334f4df7db91%3A0xc07941786d7cd874!2sAv.%20Mitre%201101%2C%20B1870AAY%20Crucesita%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1700000000000!5m2!1ses-419!2sar" 
+            width="100%" 
+            height="300" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy">
+        </iframe>
+    </div>
+
+    <hr class="footer-divisor">
+
+    <!-- Acerca de nosotros centrado -->
+    <div class="footer-container">
+        <div class="footer-seccion-centro">
+            <h3>Acerca de nosotros</h3>
+            <p>Somos una cafetería de especialidad comprometida con el tostado perfecto y la pastelería artesanal. Buscamos que cada taza sea una experiencia única.</p>
+        </div>
+        
+        <!-- Derechos y defensa abajo de todo -->
+        <div class="footer-seccion-abajo">
+            <p class="derechos">© 2026 Todos los derechos reservados.</p>
+            
+            <div class="defensa-consumidor-container">
+                <p>
+                    Defensa de las y los consumidores. Para reclamos 
+                    <a href="https://www.argentina.gob.ar/economia/industria-y-comercio/defensadelconsumidor" target="_blank" rel="noopener noreferrer" class="link-defensa">ingrese aquí</a>
+                    <a href="https://porfa3.mitiendanube.com/contacto/?order_cancellation_without_id=true" target="_blank" rel="noopener noreferrer" class="link-defensa">botón de arrepentimiento</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+</footer>
+
+<!-- SCRIPTS Y CIERRES ÚNICOS -->
+<script src="../static/app.js"></script>
+</body>
+</html>
